@@ -1,79 +1,72 @@
 import { Badge } from "@/components/ui/badge";
-import { GraduationCap, Award, Globe } from "lucide-react";
+import { GraduationCap, Award } from "lucide-react";
 
 export function Education() {
   return (
     <section id="education" className="py-24 bg-white">
       <div className="container mx-auto px-6">
-        <div className="grid lg:grid-cols-2 gap-20">
-          
+        <div className="mb-20 text-center max-w-3xl mx-auto">
+          <h2 className="text-5xl font-serif font-bold text-slate-900 mb-6 tracking-tight">Education & Certifications</h2>
+          <p className="text-lg text-slate-500 font-light leading-relaxed">
+            Academic foundation backed by professional certifications and continuous learning.
+          </p>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto mb-24">
           {/* Education */}
-          <div className="space-y-12">
-            <div>
-              <h2 className="text-4xl font-serif font-bold text-slate-900 mb-4 tracking-tight">Education</h2>
-              <div className="h-1 w-20 bg-slate-900" />
+          <div className="space-y-6">
+            <div className="flex items-center gap-4 mb-2 pl-4">
+              <div className="p-3 bg-slate-50 rounded-full">
+                <GraduationCap className="text-slate-900" size={24} />
+              </div>
+              <h3 className="text-3xl font-bold font-serif text-slate-900">Education</h3>
             </div>
-
-            <div className="space-y-8">
-              <div className="group">
-                <div className="flex justify-between items-start mb-4">
-                  <div className="space-y-1">
-                    <h3 className="text-2xl font-serif font-bold text-slate-900">Bachelor’s in Business Administration- HR</h3>
-                    <p className="text-lg text-slate-600">Netaji Subhas University of Technology, Delhi</p>
-                  </div>
-                  <div className="text-sm font-bold text-slate-400 uppercase tracking-widest pt-2">2022 – 2025</div>
+            
+            <div className="bg-white rounded-[2.5rem] p-10 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)] relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-1.5 h-full bg-[#0d9488]" />
+              <div className="flex justify-between items-start mb-6">
+                <div className="space-y-2">
+                  <h4 className="text-2xl font-bold text-slate-900 leading-tight">Bachelor’s in Business Administration (HR)</h4>
+                  <p className="text-lg text-slate-500 font-light">Netaji Subhas University of Technology</p>
+                  <p className="text-sm font-medium text-slate-400 uppercase tracking-widest">Delhi, India • Nov 2022 – May 2025</p>
                 </div>
-                <div className="flex items-center gap-3">
-                  <span className="text-sm font-bold uppercase tracking-widest text-slate-400">Result:</span>
-                  <span className="text-2xl font-serif font-bold text-[#166534]">83.1%</span>
-                </div>
+                <Badge variant="secondary" className="bg-[#dcfce7] text-[#0d9488] border-none px-3 py-1 text-base font-bold rounded-lg">83.1%</Badge>
               </div>
             </div>
           </div>
 
-          {/* Certifications & Languages */}
-          <div className="space-y-12">
-            <div>
-              <h2 className="text-4xl font-serif font-bold text-slate-900 mb-4 tracking-tight">Certifications</h2>
-              <div className="h-1 w-20 bg-slate-900" />
+          {/* Certifications */}
+          <div className="space-y-6">
+            <div className="flex items-center gap-4 mb-2 pl-4">
+              <div className="p-3 bg-slate-50 rounded-full">
+                <Award className="text-slate-900" size={24} />
+              </div>
+              <h3 className="text-3xl font-bold font-serif text-slate-900">Certifications</h3>
             </div>
-
-            <div className="space-y-10">
-              <div className="flex gap-6 items-start group">
-                <div className="p-3 bg-slate-50 rounded-xl group-hover:bg-[#dbeafe] transition-colors">
-                  <Award className="text-slate-400 group-hover:text-[#1e40af]" size={24} />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-slate-800 mb-1">Associate Professional Human Resources International (aPHRi)</h3>
-                  <p className="text-slate-500 font-medium">HRCI — 2025</p>
-                </div>
+            
+            <div className="space-y-4">
+              <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
+                <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">Associate Professional Human Resources International (aPHRi)</h4>
+                <p className="text-slate-400 font-medium">HRCI • 2025</p>
               </div>
-
-              <div className="flex gap-6 items-start group">
-                <div className="p-3 bg-slate-50 rounded-xl group-hover:bg-[#f3e8ff] transition-colors">
-                  <Award className="text-slate-400 group-hover:text-[#6b21a8]" size={24} />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-slate-800 mb-1">UK Employment Law & Recruitment Diploma</h3>
-                  <p className="text-slate-500 font-medium">Udemy — Ongoing</p>
-                </div>
-              </div>
-
-              <div className="pt-6">
-                <h4 className="text-sm font-bold uppercase tracking-[0.2em] text-slate-400 mb-6 flex items-center gap-2">
-                  <Globe size={16} />
-                  Languages
-                </h4>
-                <div className="flex flex-wrap gap-3">
-                  <Badge variant="outline" className="px-5 py-2 rounded-full border-slate-200 text-slate-600 font-medium bg-slate-50">English — Native/Bilingual</Badge>
-                  <Badge variant="outline" className="px-5 py-2 rounded-full border-slate-200 text-slate-600 font-medium bg-slate-50">Hindi — Native/Bilingual</Badge>
-                  <Badge variant="outline" className="px-5 py-2 rounded-full border-slate-200 text-slate-600 font-medium bg-slate-50">Spanish — Beginner</Badge>
-                  <Badge variant="outline" className="px-5 py-2 rounded-full border-slate-200 text-slate-600 font-medium bg-slate-50">Italian — Beginner</Badge>
-                </div>
+              <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
+                <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">UK Employment Law & Recruitment Diploma</h4>
+                <p className="text-slate-400 font-medium">Udemy • Ongoing</p>
               </div>
             </div>
           </div>
+        </div>
 
+        {/* Languages */}
+        <div className="text-center">
+          <h3 className="text-2xl font-bold font-serif text-slate-900 mb-8">Languages</h3>
+          <div className="flex flex-wrap justify-center gap-4">
+            {["English (Native/Bilingual)", "Hindi (Native/Bilingual)", "Spanish (Beginner)", "Italian (Beginner)"].map(lang => (
+              <Badge key={lang} variant="outline" className="px-8 py-3 rounded-full border-slate-100 text-slate-600 font-medium text-base bg-white shadow-sm">
+                {lang}
+              </Badge>
+            ))}
+          </div>
         </div>
       </div>
     </section>

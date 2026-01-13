@@ -1,88 +1,87 @@
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Calendar, Briefcase, MapPin } from "lucide-react";
-
 const experiences = [
   {
     title: "Human Resources Officer",
+    subtitle: "Leading HRIS Data Governance and end-to-end people operations for a global workforce.",
     company: "GABA Telepsychiatry",
     location: "Remote",
-    period: "Nov 2024 – Present",
+    period: "NOV 2024 – PRESENT",
     description: [
-      "Owned end-to-end people operations for international employees, managing onboarding and offboarding, documentation, and employee record governance, while hiring across 4+ regions.",
-      "Ensured 100% data accuracy and audit-readiness within BambooHR and ZohoRecruit, managing international documentation and Right to Work governance to support strategic MI reporting.",
       "Led HRIS Data Governance initiatives across multiple platforms, increasing reporting efficiency by 30%.",
-      "Leveraged Generative AI tools to streamline the drafting of employment contracts, update letters, and internal policy documentation.",
-      "Executed full-cycle recruitment administration, offer process coordination, negotiation support, and compliance screening.",
-      "Advised line managers on critical employee lifecycle processes and policy queries, supporting employee relations and embedding high-performance practices."
+      "Owned end-to-end International Recruitment and people operations for employees across 4+ regions.",
+      "Maintained 100% data accuracy and Global Compliance in HRIS/ATS (BambooHR, ZohoRecruit).",
+      "Leveraged Generative AI tools to streamline drafting of contracts and policy documentation."
     ]
   },
   {
     title: "Management Intern",
+    subtitle: "Supported people-related projects and employer branding initiatives with a focus on fast-paced learning.",
     company: "Rancho Labs",
     location: "Delhi, India",
-    period: "Feb 2024 – Apr 2024",
+    period: "FEB 2024 – APR 2024",
     description: [
-      "Contributed to office experience initiatives, assisting in the organisation of internal events and social programs to enhance workplace culture.",
-      "Supported internal people-related projects and employer branding efforts, resulting in a 10% improvement in lead generation.",
-      "Assisted with operational execution of people-related initiatives, contributing to scalable internal processes."
+      "Achieved rapid progression to Subject Matter Expert within 30 days, demonstrating high learning agility.",
+      "Supported internal people-related projects resulting in a 10% improvement in lead generation.",
+      "Contributed to office experience initiatives and internal events to enhance workplace culture."
     ]
   },
   {
     title: "HR and Admin Intern",
+    subtitle: "Managed high-volume HR administration and onboarding for interns.",
     company: "The Investor Co.",
     location: "Delhi, India",
-    period: "Apr 2023 – Jul 2023",
+    period: "APR 2023 – JUL 2023",
     description: [
-      "Engineered a payroll database to streamline compensation tracking & data accuracy for 70+ personnel.",
-      "Led the People Operations cycle, auditing employment contracts to ensure 100% audit readiness.",
-      "Managed onboarding operations for 70+ interns, supporting cross-functional initiatives combining HR operations, communications, and process coordination in a fast-moving startup environment.",
-      "Delivered high-volume HR administration, preparing employment contracts, offer letters, and verification documentation while ensuring compliance and confidentiality."
+      "Engineered a payroll database to streamline compensation tracking for 70+ personnel.",
+      "Managed onboarding operations for 70+ interns in a fast-moving startup environment."
     ]
   },
   {
     title: "Human Resources Intern",
+    subtitle: "Rapidly progressed to Subject Matter Expert in HR operations.",
     company: "BasketHunt Pvt. Ltd.",
     location: "Remote",
-    period: "Nov 2022 – Feb 2023",
+    period: "NOV 2022 – FEB 2023",
     description: [
-      "Built a strong foundation in HR operations and employee lifecycle support, achieving rapid progression to Subject Matter Expert within 30 days.",
-      "Supervised a team of 30+ interns, acting as a mentor and first point of contact for resolving internal administrative issues.",
-      "Managed employee and candidate casework through a ticket-based HR system (Freshdesk), delivering timely, accurate, and professional resolutions."
+      "Supervised a team of 30+ interns, acting as mentor and first point of contact.",
+      "Managed employee and candidate casework through Freshdesk with professional resolution.",
+      "Built a strong foundation in HR operations and employee lifecycle support."
     ]
   }
 ];
 
 export function Experience() {
   return (
-    <section id="experience" className="py-24 bg-[#f8fafc]">
+    <section id="experience" className="py-24 bg-[#f8fafc]/50">
       <div className="container mx-auto px-6">
-        <div className="mb-20">
-          <h2 className="text-4xl font-serif font-bold text-slate-900 mb-4 tracking-tight">Experience</h2>
-          <div className="h-1 w-20 bg-slate-900" />
+        <div className="mb-20 text-center max-w-3xl mx-auto">
+          <h2 className="text-5xl font-serif font-bold text-slate-900 mb-6 tracking-tight">Professional Experience</h2>
+          <p className="text-lg text-slate-500 font-light leading-relaxed">
+            A track record of taking ownership, improving processes, and supporting organizational growth.
+          </p>
         </div>
 
-        <div className="space-y-16 max-w-5xl">
+        <div className="space-y-6 max-w-5xl mx-auto">
           {experiences.map((exp, index) => (
-            <div key={index} className="grid md:grid-cols-4 gap-8 group">
-              <div className="md:col-span-1 space-y-2">
-                <div className="text-sm font-bold uppercase tracking-[0.2em] text-slate-400">{exp.period}</div>
-                <div className="flex items-center gap-2 text-slate-500 text-sm">
-                  <MapPin size={14} />
-                  {exp.location}
+            <div key={index} className="grid md:grid-cols-12 gap-8 items-start">
+              <div className="md:col-span-4 text-right pr-8 pt-4">
+                <div className="text-sm font-bold uppercase tracking-[0.15em] text-[#0d9488] mb-2">{exp.period}</div>
+                <div className="text-xl font-bold text-slate-900 mb-1">{exp.company}</div>
+                <div className="text-sm text-slate-400 font-medium mb-4">{exp.location}</div>
+                <div className="flex justify-end">
+                   <div className="w-3 h-3 rounded-full bg-[#0d9488]" />
                 </div>
               </div>
               
-              <div className="md:col-span-3 space-y-6">
-                <div className="space-y-1">
-                  <h3 className="text-2xl font-serif font-bold text-slate-900 group-hover:text-[#1e40af] transition-colors">{exp.title}</h3>
-                  <div className="text-lg font-medium text-slate-600">{exp.company}</div>
-                </div>
+              <div className="md:col-span-8 bg-white rounded-[2rem] p-10 shadow-[0_10px_40px_rgba(0,0,0,0.03)] border border-slate-100">
+                <h3 className="text-2xl font-bold text-slate-900 mb-2">{exp.title}</h3>
+                <p className="text-lg italic text-slate-500 font-light mb-8 leading-relaxed">
+                  {exp.subtitle}
+                </p>
                 
-                <ul className="space-y-4">
+                <ul className="space-y-6">
                   {exp.description.map((item, i) => (
-                    <li key={i} className="flex items-start gap-3 text-slate-500 leading-relaxed font-light">
-                      <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-slate-300 shrink-0" />
+                    <li key={i} className="flex items-start gap-4 text-slate-500 leading-relaxed font-light text-base">
+                      <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-slate-200 shrink-0" />
                       {item}
                     </li>
                   ))}

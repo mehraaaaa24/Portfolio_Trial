@@ -1,49 +1,41 @@
-import { Button } from "@/components/ui/button";
-import { Mail, Phone, Linkedin, MapPin, Download } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
 
 export function Contact() {
   return (
-    <section id="contact" className="py-32 bg-slate-900 text-white overflow-hidden relative">
-      <div className="absolute top-0 right-0 w-1/2 h-full bg-white/[0.02] -skew-x-12 translate-x-1/4 pointer-events-none" />
-      
-      <div className="container mx-auto px-6 relative z-10">
-        <div className="max-w-4xl">
-          <h2 className="text-5xl md:text-7xl font-serif font-bold mb-8 leading-tight">Let's work <br /><span className="italic font-normal text-slate-400">together.</span></h2>
-          <p className="text-xl text-slate-400 mb-16 max-w-xl font-light leading-relaxed">
-            I'm always looking for new challenges and opportunities to make a difference in people operations. Reach out and let's start a conversation.
+    <section id="contact" className="py-32 bg-[#0f172a] text-white">
+      <div className="container mx-auto px-6">
+        <div className="max-w-4xl mx-auto text-center mb-24">
+          <h2 className="text-6xl font-serif font-bold mb-8 leading-tight">Let's Connect</h2>
+          <p className="text-xl text-slate-400 font-light leading-relaxed">
+            I am open to relocation and new opportunities. Feel free to reach out to discuss how I can contribute to your team.
           </p>
-          
-          <div className="grid md:grid-cols-2 gap-12 mb-20">
-            <div className="space-y-8">
-              <a href="mailto:vibhutiminghlani@gmail.com" className="group block">
-                <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-2">Email</div>
-                <div className="text-2xl font-medium border-b border-white/10 pb-4 group-hover:border-white transition-colors">vibhutiminghlani@gmail.com</div>
-              </a>
-              <div className="group block">
-                <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-2">Phone</div>
-                <div className="text-2xl font-medium border-b border-white/10 pb-4 transition-colors">+91 8448107298</div>
-              </div>
+        </div>
+        
+        <div className="grid md:grid-cols-3 gap-8 max-w-[1400px] mx-auto mb-32">
+          <div className="bg-white/[0.03] rounded-[2.5rem] p-12 border border-white/[0.05] text-center flex flex-col items-center">
+            <div className="w-16 h-16 rounded-full bg-white/[0.05] flex items-center justify-center mb-8">
+              <Mail size={28} className="text-white" />
             </div>
-
-            <div className="space-y-8">
-              <div className="group block">
-                <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-2">Location</div>
-                <div className="text-2xl font-medium border-b border-white/10 pb-4 transition-colors">Delhi, India (Open to Relocation)</div>
-              </div>
-              <a href="#" className="group block">
-                <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-2">Social</div>
-                <div className="text-2xl font-medium border-b border-white/10 pb-4 group-hover:border-white transition-colors">LinkedIn Profile</div>
-              </a>
-            </div>
+            <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-4">EMAIL</div>
+            <div className="text-xl font-bold">vibhutiminghlani@gmail.com</div>
           </div>
 
-          <Button 
-            size="lg" 
-            className="rounded-full bg-white text-slate-900 hover:bg-slate-200 h-16 px-12 text-lg font-bold"
-            onClick={() => window.alert("Resume download")}
-          >
-            <Download className="mr-3 h-5 w-5" /> Download My Resume
-          </Button>
+          <div className="bg-white/[0.03] rounded-[2.5rem] p-12 border border-white/[0.05] text-center flex flex-col items-center">
+            <div className="w-16 h-16 rounded-full bg-white/[0.05] flex items-center justify-center mb-8">
+              <Phone size={28} className="text-white" />
+            </div>
+            <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-4">PHONE</div>
+            <div className="text-xl font-bold">+91 8448107298</div>
+          </div>
+
+          <div className="bg-white/[0.03] rounded-[2.5rem] p-12 border border-white/[0.05] text-center flex flex-col items-center">
+            <div className="w-16 h-16 rounded-full bg-white/[0.05] flex items-center justify-center mb-8">
+              <MapPin size={28} className="text-white" />
+            </div>
+            <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-4">LOCATION</div>
+            <div className="text-xl font-bold">Delhi, India</div>
+            <div className="text-slate-400 text-sm mt-1">(Open to Relocation)</div>
+          </div>
         </div>
       </div>
     </section>
@@ -52,15 +44,16 @@ export function Contact() {
 
 export function Footer() {
   return (
-    <footer className="py-12 bg-slate-950 border-t border-white/5">
-       <div className="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
-          <div className="text-2xl font-serif font-bold text-white">VM.</div>
-          <div className="text-slate-500 text-sm font-medium tracking-wide">
-            © {new Date().getFullYear()} Vibhuti Minghlani — Human Resources Professional.
-          </div>
-          <div className="flex gap-8 text-sm font-bold uppercase tracking-widest text-slate-400">
-             <a href="#" className="hover:text-white transition-colors">LinkedIn</a>
-             <a href="mailto:vibhutiminghlani@gmail.com" className="hover:text-white transition-colors">Email</a>
+    <footer className="py-12 bg-[#0a0f1c] border-t border-white/5">
+       <div className="container mx-auto px-6">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-8">
+            <div className="text-slate-400 text-sm font-medium tracking-wide">
+              © 2026 Vibhuti Minghlani. All rights reserved.
+            </div>
+            <div className="flex gap-12 text-sm font-bold uppercase tracking-widest text-slate-400">
+               <a href="#" className="hover:text-white transition-colors">LinkedIn</a>
+               <a href="#" className="hover:text-white transition-colors">Resume</a>
+            </div>
           </div>
        </div>
     </footer>
