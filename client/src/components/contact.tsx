@@ -14,12 +14,12 @@ export function Contact() {
         
         {/* Contact Grid */}
         <div className="grid md:grid-cols-3 gap-8 max-w-[1400px] mx-auto mb-10">
-          <div className="bg-white/[0.03] rounded-[2.5rem] p-12 border border-white/[0.05] text-center flex flex-col items-center">
+          <div className="bg-white/[0.03] rounded-[2.5rem] p-8 lg:p-12 border border-white/[0.05] text-center flex flex-col items-center min-w-0">
             <div className="w-16 h-16 rounded-full bg-white/[0.05] flex items-center justify-center mb-8">
               <Mail size={28} className="text-white" />
             </div>
             <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-4">EMAIL</div>
-            <div className="text-xl font-bold">vibhutiminghlani@gmail.com</div>
+            <div className="text-lg font-bold break-all px-2">vibhutiminghlani@gmail.com</div>
           </div>
 
           <div className="bg-white/[0.03] rounded-[2.5rem] p-12 border border-white/[0.05] text-center flex flex-col items-center">
