@@ -26,7 +26,7 @@ const skillCategories = [
 export function Skills() {
   return (
     <section id="skills" className="py-24 bg-white">
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto px-12">
         <div className="mb-20 text-center max-w-3xl mx-auto">
           <h2 className="text-5xl font-serif font-bold text-slate-900 mb-6 tracking-tight">Professional Skills</h2>
           <p className="text-lg text-slate-500 font-light leading-relaxed">
