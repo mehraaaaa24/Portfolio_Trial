@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Download } from "lucide-react";
+import { Menu, X, Download, FileText } from "lucide-react";
+import resumePdf from "@assets/Vibhuti_Minghlani-_HR_Professional_1768332972472.pdf";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -34,7 +35,12 @@ export function NavBar() {
   ];
 
   const handleResumeClick = () => {
-    window.print();
+    const link = document.createElement('a');
+    link.href = resumePdf;
+    link.download = 'Vibhuti_Minghlani_Resume.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   const handleEmailClick = () => {

@@ -1,6 +1,7 @@
-import { ArrowDown, Linkedin, Mail, Phone, Download } from "lucide-react";
+import { ArrowDown, Linkedin, Mail, Phone, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import resumePdf from "@assets/Vibhuti_Minghlani-_HR_Professional_1768332972472.pdf";
 
 export function Hero() {
   return (

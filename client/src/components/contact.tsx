@@ -12,7 +12,8 @@ export function Contact() {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-3 gap-8 max-w-[1400px] mx-auto mb-20">
+        {/* Contact Grid */}
+        <div className="grid md:grid-cols-3 gap-8 max-w-[1400px] mx-auto mb-10">
           <div className="bg-white/[0.03] rounded-[2.5rem] p-12 border border-white/[0.05] text-center flex flex-col items-center">
             <div className="w-16 h-16 rounded-full bg-white/[0.05] flex items-center justify-center mb-8">
               <Mail size={28} className="text-white" />
@@ -39,20 +40,7 @@ export function Contact() {
           </div>
         </div>
 
-        {/* Resume Download Section */}
-        <div className="max-w-4xl mx-auto text-center pt-20">
-          <a 
-            href={resumePdf} 
-            download="Vibhuti_Minghlani_Resume.pdf"
-            className="inline-flex items-center gap-4 px-10 py-5 bg-white text-[#0f172a] rounded-full font-bold text-xl hover:bg-slate-200 transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1"
-          >
-            <FileText size={24} />
-            Download My Resume (PDF)
-          </a>
-          <p className="mt-4 text-slate-500 font-light italic">
-            Click to download the latest professional resume
-          </p>
-        </div>
+        {/* Removed Resume Download Section as it's now handled by the global Resume buttons */}
       </div>
     </section>
   );
@@ -60,7 +48,12 @@ export function Contact() {
 
 export function Footer() {
   const handleResumeClick = () => {
-    window.print();
+    const link = document.createElement('a');
+    link.href = resumePdf;
+    link.download = 'Vibhuti_Minghlani_Resume.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   return (
