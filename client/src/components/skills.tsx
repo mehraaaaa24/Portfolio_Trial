@@ -36,17 +36,17 @@ export function Skills() {
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-4 max-w-[1400px] mx-auto">
           {skillCategories.map((category, index) => (
-            <div key={index} className="bg-slate-50/50 rounded-[2rem] p-8 border border-slate-100 flex flex-col">
-              <div className="mb-8">
-                 <h3 className="text-2xl font-bold font-serif text-slate-900 leading-tight mb-2">{category.title}</h3>
-                 {category.title.includes("&") && <div className="h-0.5 w-8 bg-slate-900/10 mt-2" />}
+            <div key={index} className="bg-slate-50/50 rounded-[2rem] p-6 border border-slate-100 flex flex-col">
+              <div className="mb-6">
+                 <h3 className="text-xl font-bold font-serif text-slate-900 leading-tight mb-1">{category.title}</h3>
+                 {category.title.includes("&") && <div className="h-0.5 w-6 bg-slate-900/10 mt-1" />}
               </div>
               
-              <div className="flex flex-col gap-4">
+              <div className="flex flex-col gap-3">
                 {category.skills.map((skill) => (
-                  <div key={skill} className="flex items-center gap-3 text-slate-600">
-                    <CheckCircle2 size={18} className="text-[#0d9488] shrink-0" />
-                    <span className="text-base font-medium text-slate-700">{skill}</span>
+                  <div key={skill} className="flex items-center gap-2.5 text-slate-600">
+                    <CheckCircle2 size={16} className="text-[#0d9488] shrink-0" />
+                    <span className="text-sm font-medium text-slate-700">{skill}</span>
                   </div>
                 ))}
               </div>
