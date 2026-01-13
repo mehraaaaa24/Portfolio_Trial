@@ -16,7 +16,9 @@ export function NavBar() {
   }, []);
 
   const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
+    // If "About" is clicked, we scroll to "hero" section as it's the about/intro section
+    const targetId = id === "about" ? "hero" : id;
+    const element = document.getElementById(targetId);
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
       setIsMobileMenuOpen(false);
@@ -30,6 +32,10 @@ export function NavBar() {
     { name: "Education", id: "education" },
     { name: "Contact", id: "contact" },
   ];
+
+  const handleResumeClick = () => {
+    window.open("mailto:vibhutiminghlani@gmail.com?subject=Resume Request - Vibhuti Minghlani", "_blank");
+  };
 
   return (
     <nav
@@ -54,14 +60,14 @@ export function NavBar() {
             <button
               key={link.name}
               onClick={() => scrollToSection(link.id)}
-              className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors"
+              className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors cursor-pointer"
             >
               {link.name}
             </button>
           ))}
           <Button 
-            className="rounded-full bg-slate-900 text-white hover:bg-slate-800 h-11 px-6 flex items-center gap-2"
-            onClick={() => window.alert("Resume download")}
+            className="rounded-full bg-slate-900 text-white hover:bg-slate-800 h-11 px-6 flex items-center gap-2 cursor-pointer"
+            onClick={handleResumeClick}
           >
             <Download size={16} />
             Resume

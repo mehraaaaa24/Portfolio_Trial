@@ -37,7 +37,11 @@ export function Hero() {
           </p>
           
           <div className="flex items-center gap-6 pt-4">
-             <Button size="lg" className="rounded-full bg-slate-900 hover:bg-slate-800 px-10 text-white h-14 text-base font-medium shadow-xl shadow-slate-200">
+             <Button 
+               size="lg" 
+               className="rounded-full bg-slate-900 hover:bg-slate-800 px-10 text-white h-14 text-base font-medium shadow-xl shadow-slate-200 cursor-pointer"
+               onClick={() => document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth' })}
+             >
                 View Experience
              </Button>
              <div className="flex gap-4">

@@ -43,6 +43,10 @@ export function Contact() {
 }
 
 export function Footer() {
+  const handleResumeClick = () => {
+    window.open("mailto:vibhutiminghlani@gmail.com?subject=Resume Request - Vibhuti Minghlani", "_blank");
+  };
+
   return (
     <footer className="py-12 bg-[#0a0f1c] border-t border-white/5">
        <div className="container mx-auto px-6">
@@ -51,8 +55,8 @@ export function Footer() {
               © 2026 Vibhuti Minghlani. All rights reserved.
             </div>
             <div className="flex gap-12 text-sm font-bold uppercase tracking-widest text-slate-400">
-               <a href="#" className="hover:text-white transition-colors">LinkedIn</a>
-               <a href="#" className="hover:text-white transition-colors">Resume</a>
+               <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
+               <button onClick={handleResumeClick} className="hover:text-white transition-colors cursor-pointer bg-transparent border-none p-0 font-bold uppercase tracking-widest">Resume</button>
             </div>
           </div>
        </div>
