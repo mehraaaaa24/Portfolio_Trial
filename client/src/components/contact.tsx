@@ -39,26 +39,19 @@ export function Contact() {
           </div>
         </div>
 
-        {/* Resume PDF Section */}
-        <div className="max-w-4xl mx-auto text-center pt-10">
-          <h3 className="text-3xl font-serif font-bold mb-8 tracking-tight text-white">Resume</h3>
-          <div className="bg-white/5 rounded-[2.5rem] p-4 border border-white/10 overflow-hidden shadow-2xl">
-            <iframe 
-              src={`${resumePdf}#toolbar=0&navpanes=0&scrollbar=0`} 
-              className="w-full h-[800px] rounded-[1.5rem]"
-              title="Vibhuti Minghlani Resume"
-            />
-          </div>
-          <div className="mt-8">
-            <a 
-              href={resumePdf} 
-              download="Vibhuti_Minghlani_Resume.pdf"
-              className="inline-flex items-center gap-3 px-8 py-4 bg-white text-[#0f172a] rounded-full font-bold hover:bg-slate-200 transition-colors"
-            >
-              <FileText size={20} />
-              Download PDF Resume
-            </a>
-          </div>
+        {/* Resume Download Section */}
+        <div className="max-w-4xl mx-auto text-center pt-20">
+          <a 
+            href={resumePdf} 
+            download="Vibhuti_Minghlani_Resume.pdf"
+            className="inline-flex items-center gap-4 px-10 py-5 bg-white text-[#0f172a] rounded-full font-bold text-xl hover:bg-slate-200 transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1"
+          >
+            <FileText size={24} />
+            Download My Resume (PDF)
+          </a>
+          <p className="mt-4 text-slate-500 font-light italic">
+            Click to download the latest professional resume
+          </p>
         </div>
       </div>
     </section>
