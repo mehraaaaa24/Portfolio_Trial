@@ -1,78 +1,89 @@
-import { ArrowDown, Linkedin, Mail, Phone } from "lucide-react";
+import { ArrowDown, Linkedin, Mail, Phone, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import headerBg from "@assets/generated_images/minimalist_abstract_geometric_background_in_soft_blue_and_white.png";
 
 export function Hero() {
-  const scrollToExperience = () => {
-    document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" });
-  };
-
   return (
     <section 
       id="hero"
-      className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden"
+      className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-[#f0f2f5]"
     >
-      {/* Background with overlay */}
-      <div className="absolute inset-0 z-0">
-        <img 
-          src={headerBg} 
-          alt="Abstract Background" 
-          className="w-full h-full object-cover opacity-20"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background" />
+      {/* Abstract Background Overlay */}
+      <div className="absolute inset-0 z-0 opacity-40">
+         <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-white/40 skew-x-12 -translate-y-1/2 translate-x-1/4" />
+         <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-white/30 -skew-x-12 translate-y-1/4 -translate-x-1/4" />
       </div>
 
-      <div className="container relative z-10 px-6 mx-auto text-center md:text-left grid md:grid-cols-2 gap-12 items-center">
-        <div className="space-y-6 animate-in slide-in-from-left duration-700 fade-in">
-          <div className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-2">
-            HR Professional & Operations Specialist
-          </div>
-          <h1 className="text-4xl md:text-6xl font-heading font-bold text-foreground leading-tight">
-            Hello, I'm <br />
-            <span className="text-primary">Vibhuti Minghlani</span>
+      <div className="container relative z-10 px-6 mx-auto grid lg:grid-cols-12 gap-12 items-center">
+        <div className="lg:col-span-7 space-y-8 animate-in slide-in-from-left duration-700 fade-in">
+          <Badge variant="secondary" className="bg-[#dcfce7] text-[#166534] border-none px-4 py-1.5 rounded-full font-medium">
+            HR Professional & People Operations Specialist
+          </Badge>
+          
+          <h1 className="text-7xl md:text-8xl font-serif font-bold text-[#1e293b] leading-[1.1]">
+            Vibhuti <br />
+            <span className="italic">Minghlani</span>
           </h1>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-lg leading-relaxed">
-            Data-driven HR Graduate with 1.9 years of experience. Specializing in HRIS governance, talent acquisition, and scaling people operations in high-growth environments.
+
+          <div className="flex flex-wrap gap-3 pt-2">
+            <Badge variant="outline" className="rounded-full px-4 py-1 uppercase text-[10px] tracking-widest font-bold border-slate-300">International Recruitment</Badge>
+            <Badge variant="outline" className="rounded-full px-4 py-1 uppercase text-[10px] tracking-widest font-bold border-slate-300">Global Compliance</Badge>
+            <Badge variant="outline" className="rounded-full px-4 py-1 uppercase text-[10px] tracking-widest font-bold border-slate-300">Fast Learner</Badge>
+            <Badge variant="outline" className="rounded-full px-4 py-1 uppercase text-[10px] tracking-widest font-bold border-slate-300">People Operations</Badge>
+          </div>
+
+          <p className="text-xl text-slate-600 max-w-xl leading-relaxed font-light">
+            Data-driven HR Graduate with 1.9+ years of experience in high-growth environments. Specialized in <span className="font-semibold text-slate-800">International Recruitment and Global Operations</span>, leveraging HRIS analytics to solve complex people challenges while ensuring 100% compliance.
           </p>
           
-          <div className="flex flex-wrap gap-4 justify-center md:justify-start pt-4">
-            <Button size="lg" className="rounded-full px-8" onClick={() => window.open("mailto:vibhutiminghlani@gmail.com")}>
-              <Mail className="mr-2 h-4 w-4" /> Get in Touch
-            </Button>
-            <Button variant="outline" size="lg" className="rounded-full px-8" onClick={() => window.open("https://linkedin.com", "_blank")}>
-              <Linkedin className="mr-2 h-4 w-4" /> LinkedIn
-            </Button>
-          </div>
-
-          <div className="flex items-center justify-center md:justify-start gap-6 pt-8 text-sm text-muted-foreground">
-            <div className="flex items-center gap-2">
-              <Phone className="h-4 w-4" /> +91 8448107298
-            </div>
-            <div className="flex items-center gap-2">
-              <Mail className="h-4 w-4" /> vibhutiminghlani@gmail.com
-            </div>
+          <div className="flex items-center gap-6 pt-4">
+             <Button size="lg" className="rounded-full bg-slate-900 hover:bg-slate-800 px-8 text-white h-14">
+                View Experience
+             </Button>
+             <div className="flex gap-4">
+                <a href="#" className="p-3 rounded-full bg-white shadow-sm hover:shadow-md transition-shadow text-slate-600"><Linkedin size={20} /></a>
+                <a href="mailto:vibhutiminghlani@gmail.com" className="p-3 rounded-full bg-white shadow-sm hover:shadow-md transition-shadow text-slate-600"><Mail size={20} /></a>
+             </div>
           </div>
         </div>
 
-        {/* Abstract visual or profile placeholder */}
-        <div className="hidden md:flex justify-center animate-in slide-in-from-right duration-700 fade-in delay-200">
-           <div className="relative w-80 h-80 md:w-96 md:h-96">
-              <div className="absolute inset-0 bg-primary/20 rounded-full blur-3xl animate-pulse" />
-              <div className="absolute inset-4 bg-background/80 backdrop-blur-sm rounded-2xl shadow-2xl border border-white/20 flex items-center justify-center p-8">
-                 <div className="text-center space-y-4">
-                    <div className="text-5xl font-heading font-bold text-primary">1.9+</div>
-                    <div className="text-sm text-muted-foreground uppercase tracking-wider">Years Experience</div>
-                    <div className="w-12 h-1 bg-primary/20 mx-auto rounded-full" />
-                    <div className="text-5xl font-heading font-bold text-primary">100%</div>
-                    <div className="text-sm text-muted-foreground uppercase tracking-wider">Data Accuracy</div>
+        {/* Info Card - Match image design */}
+        <div className="lg:col-span-5 flex justify-center lg:justify-end animate-in slide-in-from-right duration-700 fade-in delay-200">
+           <div className="bg-white rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.05)] p-10 w-full max-w-md space-y-10">
+              
+              <div className="flex items-center gap-6">
+                 <div className="w-16 h-16 rounded-full bg-[#dcfce7] flex items-center justify-center text-[#166534] font-bold text-xl">
+                    83%
+                 </div>
+                 <div>
+                    <h3 className="text-lg font-bold text-slate-800">Academic Excellence</h3>
+                    <p className="text-slate-500">BBA-HR Graduate</p>
                  </div>
               </div>
+
+              <div className="flex items-center gap-6">
+                 <div className="w-16 h-16 rounded-full bg-[#dbeafe] flex items-center justify-center text-[#1e40af] font-bold text-xl">
+                    1.9y
+                 </div>
+                 <div>
+                    <h3 className="text-lg font-bold text-slate-800">Professional Experience</h3>
+                    <p className="text-slate-500">High-growth environments</p>
+                 </div>
+              </div>
+
+              <div className="flex items-center gap-6">
+                 <div className="w-16 h-16 rounded-full bg-[#f3e8ff] flex items-center justify-center text-[#6b21a8] font-bold text-xl">
+                    4+
+                 </div>
+                 <div>
+                    <h3 className="text-lg font-bold text-slate-800">Global Reach</h3>
+                    <p className="text-slate-500">Regions Managed</p>
+                 </div>
+              </div>
+
            </div>
         </div>
-      </div>
-
-      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer text-muted-foreground hover:text-primary transition-colors" onClick={scrollToExperience}>
-        <ArrowDown size={24} />
       </div>
     </section>
   );

@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
-import { Link } from "wouter";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -26,9 +25,10 @@ export function NavBar() {
 
   const navLinks = [
     { name: "About", id: "about" },
-    { name: "Experience", id: "experience" },
     { name: "Skills", id: "skills" },
+    { name: "Experience", id: "experience" },
     { name: "Education", id: "education" },
+    { name: "Contact", id: "contact" },
   ];
 
   return (
@@ -36,37 +36,43 @@ export function NavBar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         isScrolled
-          ? "bg-background/80 backdrop-blur-md shadow-sm py-4"
-          : "bg-transparent py-6"
+          ? "bg-white/80 backdrop-blur-md py-4"
+          : "bg-transparent py-8"
       )}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         <div 
-          className="text-xl font-heading font-bold text-primary cursor-pointer"
+          className="text-2xl font-serif font-bold text-slate-900 cursor-pointer"
           onClick={() => scrollToSection("hero")}
         >
           VM.
         </div>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex items-center space-x-8">
+        <div className="hidden md:flex items-center space-x-10">
           {navLinks.map((link) => (
             <button
               key={link.name}
               onClick={() => scrollToSection(link.id)}
-              className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
+              className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors"
             >
               {link.name}
             </button>
           ))}
-          <Button onClick={() => scrollToSection("contact")}>Contact Me</Button>
+          <Button 
+            className="rounded-full bg-slate-900 text-white hover:bg-slate-800 h-11 px-6 flex items-center gap-2"
+            onClick={() => window.alert("Resume download")}
+          >
+            <Download size={16} />
+            Resume
+          </Button>
         </div>
 
         {/* Mobile Menu Toggle */}
         <div className="md:hidden">
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="text-foreground p-2"
+            className="text-slate-900 p-2"
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -75,18 +81,18 @@ export function NavBar() {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="absolute top-full left-0 right-0 bg-background border-b md:hidden p-4 flex flex-col space-y-4 shadow-lg animate-in slide-in-from-top-5">
+        <div className="absolute top-full left-0 right-0 bg-white border-b md:hidden p-6 flex flex-col space-y-4 shadow-xl animate-in slide-in-from-top-5">
           {navLinks.map((link) => (
             <button
               key={link.name}
               onClick={() => scrollToSection(link.id)}
-              className="text-left text-sm font-medium text-foreground py-2 px-4 hover:bg-muted rounded-md"
+              className="text-left text-lg font-medium text-slate-900 py-2 border-b border-slate-100 last:border-0"
             >
               {link.name}
             </button>
           ))}
-          <Button className="w-full" onClick={() => scrollToSection("contact")}>
-            Contact Me
+          <Button className="w-full rounded-full h-14 bg-slate-900 mt-4">
+            Download Resume
           </Button>
         </div>
       )}
