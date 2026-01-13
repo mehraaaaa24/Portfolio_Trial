@@ -58,7 +58,7 @@ export function NavBar() {
     >
       <div className="container mx-auto px-20 flex items-center justify-between">
         <div 
-          className="text-2xl font-serif font-bold text-slate-900 cursor-pointer"
+          className="text-xl font-serif font-bold text-slate-900 cursor-pointer"
           onClick={() => scrollToSection("hero")}
         >
           VM.

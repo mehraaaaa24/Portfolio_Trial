@@ -21,19 +21,19 @@ export function Hero() {
             HR Professional & People Operations Specialist
           </Badge>
           
-          <h1 className="text-6xl md:text-[90px] font-serif font-bold text-[#1e293b] leading-[0.9] tracking-tight">
+          <h1 className="text-5xl md:text-[87px] font-serif font-bold text-[#1e293b] leading-[0.9] tracking-tight">
             Vibhuti <br />
             <span className="italic font-normal">Minghlani</span>
           </h1>
 
           <div className="flex flex-wrap gap-3 pt-2">
-            <Badge variant="outline" className="rounded-full px-5 py-2 uppercase text-[11px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">International Recruitment</Badge>
-            <Badge variant="outline" className="rounded-full px-5 py-2 uppercase text-[11px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">Global Compliance</Badge>
-            <Badge variant="outline" className="rounded-full px-5 py-2 uppercase text-[11px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">Fast Learner</Badge>
-            <Badge variant="outline" className="rounded-full px-5 py-2 uppercase text-[11px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">People Operations</Badge>
+            <Badge variant="outline" className="rounded-full px-5 py-2 uppercase text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">International Recruitment</Badge>
+            <Badge variant="outline" className="rounded-full px-5 py-2 uppercase text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">Global Compliance</Badge>
+            <Badge variant="outline" className="rounded-full px-5 py-2 uppercase text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">Fast Learner</Badge>
+            <Badge variant="outline" className="rounded-full px-5 py-2 uppercase text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">People Operations</Badge>
           </div>
 
-          <p className="text-lg text-slate-500 max-w-[580px] leading-relaxed font-light">
+          <p className="text-md text-slate-500 max-w-[580px] leading-relaxed font-light">
             Data-driven HR Graduate with 1.5+ years of experience in high-growth environments. Specialised in <span className="font-semibold text-slate-800">International Recruitment and Global Operations</span>, leveraging HRIS analytics to solve complex people challenges while ensuring 100% compliance.
           </p>
           

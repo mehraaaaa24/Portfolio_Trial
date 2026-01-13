@@ -6,8 +6,8 @@ export function Contact() {
     <section id="contact" className="py-32 bg-[#0f172a] text-white">
       <div className="container mx-auto px-20">
         <div className="max-w-4xl mx-auto text-center mb-24">
-          <h2 className="text-5xl font-serif font-bold mb-8 leading-tight">Let's Connect</h2>
-          <p className="text-lg text-slate-400 font-light leading-relaxed">
+          <h2 className="text-4xl font-serif font-bold mb-8 leading-tight">Let's Connect</h2>
+          <p className="text-md text-slate-400 font-light leading-relaxed">
             I am open to relocation and new opportunities. Feel free to reach out to discuss how I can contribute to your team.
           </p>
         </div>

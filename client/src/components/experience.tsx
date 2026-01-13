@@ -54,8 +54,8 @@ export function Experience() {
     <section id="experience" className="py-24 bg-[#f8fafc]/50">
       <div className="container mx-auto px-20">
         <div className="mb-20 text-center max-w-3xl mx-auto">
-          <h2 className="text-4xl font-serif font-bold text-slate-900 mb-6 tracking-tight">Professional Experience</h2>
-          <p className="text-base text-slate-500 font-light leading-relaxed">
+          <h2 className="text-3xl font-serif font-bold text-slate-900 mb-6 tracking-tight">Professional Experience</h2>
+          <p className="text-sm text-slate-500 font-light leading-relaxed">
             A track record of taking ownership, improving processes, and supporting organizational growth.
           </p>
         </div>
