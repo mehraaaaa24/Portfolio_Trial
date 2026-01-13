@@ -3,61 +3,47 @@ import { CheckCircle2, Laptop, Users, BarChart3, Globe } from "lucide-react";
 
 const skillCategories = [
   {
-    title: "HRIS & Systems",
-    icon: <Laptop className="w-6 h-6 text-primary" />,
-    skills: ["BambooHR", "OrangeHRM", "TestGorilla", "ZohoPeople", "Freshdesk", "LinkedIn Recruiter", "Indeed", "ZohoRecruit"]
+    title: "HRIS/Systems",
+    icon: <Laptop className="w-5 h-5 text-slate-400" />,
+    skills: ["BambooHR", "OrangeHRM", "TestGorilla", "ZohoPeople", "LinkedIn Recruiter", "Indeed", "ZohoRecruit"]
   },
   {
-    title: "Productivity Tools",
-    icon: <Globe className="w-6 h-6 text-primary" />,
-    skills: ["MS Office Suite", "Excel (Advanced)", "PowerPoint", "MS Teams", "Slack", "Smartsheet", "Google Workspace", "Teamwork"]
+    title: "Productivity",
+    icon: <Globe className="w-5 h-5 text-slate-400" />,
+    skills: ["MS Office Suite (Word, Excel, PowerPoint)", "MS Teams", "Slack", "Smartsheet", "Google Drive", "Outlook", "Teamwork"]
   },
   {
-    title: "Core Competencies",
-    icon: <Users className="w-6 h-6 text-primary" />,
-    skills: ["HR Operations", "Talent Acquisition", "Employee Lifecycle", "Stakeholder Management", "Policy Implementation", "Compliance & Audit", "Managerial Coaching"]
-  },
-  {
-    title: "Data & Strategy",
-    icon: <BarChart3 className="w-6 h-6 text-primary" />,
-    skills: ["Data Governance", "HR Analytics", "Reporting & Insights", "Process Optimization", "Strategic Problem Solving", "Data-Driven Storytelling"]
+    title: "Key Skills",
+    icon: <Users className="w-5 h-5 text-slate-400" />,
+    skills: ["HR Operations Excellence", "International Workforce Administration", "End-to-End Recruitment", "Employee Lifecycle Management", "Confidentiality", "HRIS & ATS Governance", "Global Employment Compliance", "Data Accuracy", "Stakeholder Management", "Managerial Coaching Support", "Strategic Problem Solving", "Data-Driven Storytelling", "Policy Implementation & Guidance", "Office Experience Management", "Event Coordination", "ISO 27001 & SOC2 Awareness"]
   }
 ];
 
 export function Skills() {
   return (
-    <section id="skills" className="py-24 bg-background">
+    <section id="skills" className="py-24 bg-white">
       <div className="container mx-auto px-6">
-        <div className="mb-16 text-center max-w-2xl mx-auto">
-          <Badge variant="outline" className="mb-4 py-1 px-4 border-primary/20 text-primary">Expertise</Badge>
-          <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">Skills & Capabilities</h2>
-          <p className="text-muted-foreground">
-            A comprehensive toolkit combining technical proficiency with strategic HR competencies.
-          </p>
+        <div className="mb-16">
+          <h2 className="text-4xl font-serif font-bold text-slate-900 mb-4 tracking-tight">Core Skills</h2>
+          <div className="h-1 w-20 bg-slate-900" />
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl">
           {skillCategories.map((category, index) => (
-            <div 
-              key={index} 
-              className="group p-8 rounded-2xl border border-border bg-card hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
-            >
-              <div className="flex items-center gap-4 mb-6">
-                <div className="p-3 rounded-lg bg-primary/10 group-hover:bg-primary/20 transition-colors">
+            <div key={index} className="space-y-6">
+              <div className="flex items-center gap-3">
+                <div className="p-2 bg-slate-50 rounded-lg">
                   {category.icon}
                 </div>
-                <h3 className="text-xl font-bold font-heading">{category.title}</h3>
+                <h3 className="text-xl font-bold font-serif text-slate-800">{category.title}</h3>
               </div>
               
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-col gap-3">
                 {category.skills.map((skill) => (
-                  <span 
-                    key={skill} 
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-secondary text-secondary-foreground border border-transparent group-hover:border-primary/20 transition-colors"
-                  >
-                    <CheckCircle2 size={14} className="text-primary/70" />
-                    {skill}
-                  </span>
+                  <div key={skill} className="flex items-start gap-3 text-slate-600 group">
+                    <CheckCircle2 size={16} className="text-slate-300 mt-1 shrink-0 group-hover:text-[#166534] transition-colors" />
+                    <span className="text-base font-light leading-snug">{skill}</span>
+                  </div>
                 ))}
               </div>
             </div>
