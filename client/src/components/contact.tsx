@@ -44,7 +44,7 @@ export function Contact() {
 
 export function Footer() {
   const handleResumeClick = () => {
-    window.open("mailto:vibhutiminghlani@gmail.com?subject=Resume Request - Vibhuti Minghlani", "_blank");
+    window.print();
   };
 
   return (

@@ -44,7 +44,7 @@ export function Hero() {
              >
                 View Experience
              </Button>
-             <div className="flex gap-4">
+             <div className="flex gap-4 items-center">
                 <a 
                   href="https://www.linkedin.com/in/vibhuti-minghlani-47383a23b/" 
                   target="_blank" 
@@ -55,9 +55,10 @@ export function Hero() {
                 </a>
                 <a 
                   href="mailto:vibhutiminghlani@gmail.com" 
-                  className="p-3.5 rounded-full bg-white shadow-sm hover:shadow-md transition-all text-slate-600 border border-slate-100"
+                  className="flex items-center gap-2 px-5 py-3.5 rounded-full bg-white shadow-sm hover:shadow-md transition-all text-slate-600 border border-slate-100 text-sm font-medium"
                 >
                   <Mail size={20} />
+                  vibhutiminghlani@gmail.com
                 </a>
              </div>
           </div>
