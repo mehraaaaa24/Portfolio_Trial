@@ -11,8 +11,8 @@ export default function Home() {
       <NavBar />
       <main>
         <Hero />
-        <Experience />
         <Skills />
+        <Experience />
         <Education />
         <Contact />
       </main>
