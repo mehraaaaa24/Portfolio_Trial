@@ -37,6 +37,10 @@ export function NavBar() {
     window.open("mailto:vibhutiminghlani@gmail.com?subject=Resume Request - Vibhuti Minghlani", "_blank");
   };
 
+  const handleEmailClick = () => {
+    window.location.href = "mailto:vibhutiminghlani@gmail.com";
+  };
+
   return (
     <nav
       className={cn(

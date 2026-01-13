@@ -55,7 +55,14 @@ export function Footer() {
               © 2026 Vibhuti Minghlani. All rights reserved.
             </div>
             <div className="flex gap-12 text-sm font-bold uppercase tracking-widest text-slate-400">
-               <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
+               <a 
+                 href="https://www.linkedin.com/in/vibhuti-minghlani-47383a23b/" 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 className="hover:text-white transition-colors"
+               >
+                 LinkedIn
+               </a>
                <button onClick={handleResumeClick} className="hover:text-white transition-colors cursor-pointer bg-transparent border-none p-0 font-bold uppercase tracking-widest">Resume</button>
             </div>
           </div>
