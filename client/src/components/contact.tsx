@@ -1,4 +1,5 @@
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin, FileText } from "lucide-react";
+import resumePdf from "@assets/Vibhuti_Minghlani-_HR_Professional_1768332972472.pdf";
 
 export function Contact() {
   return (
@@ -11,7 +12,7 @@ export function Contact() {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-3 gap-8 max-w-[1400px] mx-auto mb-32">
+        <div className="grid md:grid-cols-3 gap-8 max-w-[1400px] mx-auto mb-20">
           <div className="bg-white/[0.03] rounded-[2.5rem] p-12 border border-white/[0.05] text-center flex flex-col items-center">
             <div className="w-16 h-16 rounded-full bg-white/[0.05] flex items-center justify-center mb-8">
               <Mail size={28} className="text-white" />
@@ -35,6 +36,28 @@ export function Contact() {
             <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-4">LOCATION</div>
             <div className="text-xl font-bold">Delhi, India</div>
             <div className="text-slate-400 text-sm mt-1">(Open to Relocation)</div>
+          </div>
+        </div>
+
+        {/* Resume PDF Section */}
+        <div className="max-w-4xl mx-auto text-center pt-10">
+          <h3 className="text-3xl font-serif font-bold mb-8 tracking-tight text-white">Resume</h3>
+          <div className="bg-white/5 rounded-[2.5rem] p-4 border border-white/10 overflow-hidden shadow-2xl">
+            <iframe 
+              src={`${resumePdf}#toolbar=0&navpanes=0&scrollbar=0`} 
+              className="w-full h-[800px] rounded-[1.5rem]"
+              title="Vibhuti Minghlani Resume"
+            />
+          </div>
+          <div className="mt-8">
+            <a 
+              href={resumePdf} 
+              download="Vibhuti_Minghlani_Resume.pdf"
+              className="inline-flex items-center gap-3 px-8 py-4 bg-white text-[#0f172a] rounded-full font-bold hover:bg-slate-200 transition-colors"
+            >
+              <FileText size={20} />
+              Download PDF Resume
+            </a>
           </div>
         </div>
       </div>
