@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section 
       id="hero"
-      className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-[#f0f2f5] scale-[0.95]"
+      className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-[#f0f2f5]"
     >
       {/* Abstract Background Overlay */}
       <div className="absolute inset-0 z-0 opacity-40 pointer-events-none">
