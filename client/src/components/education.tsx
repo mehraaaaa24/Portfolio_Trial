@@ -4,10 +4,10 @@ import { GraduationCap, Award } from "lucide-react";
 export function Education() {
   return (
     <section id="education" className="py-24 bg-white">
-      <div className="container mx-auto px-12">
+      <div className="container mx-auto px-20">
         <div className="mb-20 text-center max-w-3xl mx-auto">
-          <h2 className="text-5xl font-serif font-bold text-slate-900 mb-6 tracking-tight">Education & Certifications</h2>
-          <p className="text-lg text-slate-500 font-light leading-relaxed">
+          <h2 className="text-4xl font-serif font-bold text-slate-900 mb-6 tracking-tight">Education & Certifications</h2>
+          <p className="text-base text-slate-500 font-light leading-relaxed">
             Academic foundation backed by professional certifications and continuous learning.
           </p>
         </div>

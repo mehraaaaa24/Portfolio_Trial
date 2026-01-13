@@ -15,13 +15,13 @@ export function Hero() {
          <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-white/40 -skew-x-12 translate-y-1/4 -translate-x-1/4" />
       </div>
 
-      <div className="container relative z-10 px-12 mx-auto grid lg:grid-cols-12 gap-12 items-center">
+      <div className="container relative z-10 px-20 mx-auto grid lg:grid-cols-12 gap-12 items-center">
         <div className="lg:col-span-7 space-y-8 animate-in slide-in-from-left duration-700 fade-in">
           <Badge variant="secondary" className="bg-[#dcfce7] text-[#166534] border-none px-4 py-1.5 rounded-full font-medium text-sm">
             HR Professional & People Operations Specialist
           </Badge>
           
-          <h1 className="text-7xl md:text-[100px] font-serif font-bold text-[#1e293b] leading-[0.9] tracking-tight">
+          <h1 className="text-6xl md:text-[90px] font-serif font-bold text-[#1e293b] leading-[0.9] tracking-tight">
             Vibhuti <br />
             <span className="italic font-normal">Minghlani</span>
           </h1>
@@ -33,7 +33,7 @@ export function Hero() {
             <Badge variant="outline" className="rounded-full px-5 py-2 uppercase text-[11px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">People Operations</Badge>
           </div>
 
-          <p className="text-xl text-slate-500 max-w-[580px] leading-relaxed font-light">
+          <p className="text-lg text-slate-500 max-w-[580px] leading-relaxed font-light">
             Data-driven HR Graduate with 1.5+ years of experience in high-growth environments. Specialised in <span className="font-semibold text-slate-800">International Recruitment and Global Operations</span>, leveraging HRIS analytics to solve complex people challenges while ensuring 100% compliance.
           </p>
           
