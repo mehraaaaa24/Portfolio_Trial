@@ -3,11 +3,11 @@ import resumePdf from "@assets/Vibhuti_Minghlani-_HR_Professional_1768332972472.
 
 export function Contact() {
   return (
-    <section id="contact" className="py-32 bg-[#0f172a] text-white">
-      <div className="container mx-auto px-20">
-        <div className="max-w-4xl mx-auto text-center mb-24">
-          <h2 className="text-4xl font-serif font-bold mb-8 leading-tight">Let's Connect</h2>
-          <p className="text-md text-slate-400 font-light leading-relaxed">
+    <section id="contact" className="py-20 md:py-32 bg-[#0f172a] text-white">
+      <div className="container mx-auto px-6 md:px-20">
+        <div className="max-w-4xl mx-auto text-center mb-16 md:mb-24">
+          <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6 md:mb-8 leading-tight">Let's Connect</h2>
+          <p className="text-sm md:text-md text-slate-400 font-light leading-relaxed">
             I am open to relocation and new opportunities. Feel free to reach out to discuss how I can contribute to your team.
           </p>
         </div>
@@ -58,7 +58,7 @@ export function Footer() {
 
   return (
     <footer className="py-12 bg-[#0a0f1c] border-t border-white/5">
-       <div className="container mx-auto px-20">
+       <div className="container mx-auto px-6 md:px-20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-8">
             <div className="text-slate-400 text-sm font-medium tracking-wide">
               © 2026 Vibhuti Minghlani. All rights reserved.

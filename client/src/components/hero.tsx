@@ -15,13 +15,13 @@ export function Hero() {
          <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-white/40 -skew-x-12 translate-y-1/4 -translate-x-1/4" />
       </div>
 
-      <div className="container relative z-10 px-20 mx-auto grid lg:grid-cols-12 gap-12 items-center">
-        <div className="lg:col-span-7 space-y-8 animate-in slide-in-from-left duration-700 fade-in">
-          <Badge variant="secondary" className="bg-[#dcfce7] text-[#166534] border-none px-4 py-1.5 rounded-full font-medium text-sm">
+      <div className="container relative z-10 px-6 md:px-20 mx-auto grid lg:grid-cols-12 gap-12 items-center">
+        <div className="lg:col-span-7 space-y-6 md:space-y-8 animate-in slide-in-from-left duration-700 fade-in">
+          <Badge variant="secondary" className="bg-[#dcfce7] text-[#166534] border-none px-4 py-1.5 rounded-full font-medium text-xs md:text-sm">
             HR Professional & People Operations Specialist
           </Badge>
           
-          <h1 className="text-5xl md:text-[87px] font-serif font-bold text-[#1e293b] leading-[0.9] tracking-tight">
+          <h1 className="text-4xl sm:text-5xl md:text-[87px] font-serif font-bold text-[#1e293b] leading-[0.9] tracking-tight">
             Vibhuti <br />
             <span className="italic font-normal">Minghlani</span>
           </h1>
