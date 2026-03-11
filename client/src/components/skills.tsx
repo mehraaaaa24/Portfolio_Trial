@@ -4,22 +4,22 @@ const skillCategories = [
   {
     title: "HRIS & Systems",
     icon: <Layout className="w-8 h-8 text-slate-900" />,
-    skills: ["BambooHR", "OrangeHRM", "TestGorilla", "ZohoPeople", "ZohoRecruit", "Freshdesk", "LinkedIn Recruiter", "Indeed", "Glassdoor", "Monster", "Seek", "Naukri", "Internshala", "Reed"]
+    skills: ["Zoho People & Recruit", "BambooHR", "Workday (HCM Basics)", "OrangeHRM", "TestGorilla", "Zoho Learn", "Freshdesk"]
   },
   {
-    title: "Core Competencies",
+    title: "Automation & AI",
     icon: <Users className="w-8 h-8 text-slate-900" />,
-    skills: ["Stakeholder Management", "Managerial Coaching", "Strategic Problem Solving", "Data-Driven Storytelling", "Policy Implementation", "Talent Acquisition", "Employee Lifecycle", "Office Experience Management", "Generative AI", "AI Automation"]
+    skills: ["Workflow Automation (Zoho Blueprint)", "Digital Onboarding Architecture", "AI-Augmented Sourcing", "GenAI Prompt Engineering (IBM Certified)", "Automated Training Frameworks", "Data Migration & Mapping"]
   },
   {
-    title: "Productivity & Tools",
+    title: "People Systems & Data",
     icon: <BarChart3 className="w-8 h-8 text-slate-900" />,
-    skills: ["MS Office Suite", "MS Teams", "Slack", "Smartsheet", "Google Drive", "Outlook", "Teamwork"]
+    skills: ["HRIS Data Governance", "People Analytics & Reporting", "Custom Module Configuration", "Dashboard Development", "100% Data Integrity Management", "HR Process Optimisation"]
   },
   {
-    title: "Global & Compliance",
+    title: "Compliance & Governance",
     icon: <Globe className="w-8 h-8 text-slate-900" />,
-    skills: ["International Workforce Admin", "Global Employment Compliance", "Right to Work Governance", "HIPAA", "ISO 27001 Awareness", "SOC2 Awareness", "Data Integrity (100% Accuracy)"]
+    skills: ["UK Employment Law (ACAS — In Progress)", "GDPR & Data Protection (Certified)", "US & Regional Compliance", "Right to Work Governance", "Global Workforce Administration", "Data Integrity (100% Accuracy)"]
   }
 ];
 
@@ -30,7 +30,7 @@ export function Skills() {
         <div className="mb-12 md:mb-20 text-center max-w-3xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-serif font-bold text-slate-900 mb-4 md:mb-6 tracking-tight">Professional Skills</h2>
           <p className="text-xs md:text-sm text-slate-500 font-light leading-relaxed">
-            A comprehensive toolkit combining technical proficiency in modern HR systems with strategic people operations expertise.
+            A hands-on toolkit built across HRIS implementation, automation architecture, and global people operations.
           </p>
         </div>
 

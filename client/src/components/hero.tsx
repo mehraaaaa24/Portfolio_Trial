@@ -19,7 +19,7 @@ export function Hero() {
         <div className="flex flex-col lg:flex-row gap-12 items-center">
           <div className="w-full lg:w-7/12 space-y-6 md:space-y-8 animate-in slide-in-from-left duration-700 fade-in">
             <Badge variant="secondary" className="bg-[#dcfce7] text-[#166534] border-none px-4 py-1.5 rounded-full font-medium text-xs md:text-sm w-fit">
-              HR Professional & People Operations Specialist
+              HR Systems & Automation Specialist
             </Badge>
             
             <h1 className="text-4xl sm:text-5xl md:text-[87px] font-serif font-bold text-[#1e293b] leading-[1.1] md:leading-[0.9] tracking-tight">
@@ -28,14 +28,14 @@ export function Hero() {
             </h1>
 
             <div className="flex flex-wrap gap-2 md:gap-3 pt-2">
-              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">International Recruitment</Badge>
-              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">Global Compliance</Badge>
-              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">Fast Learner</Badge>
-              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">People Operations</Badge>
+              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">HRIS IMPLEMENTATION</Badge>
+              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">WORKFLOW AUTOMATION</Badge>
+              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">PEOPLE SYSTEMS</Badge>
+              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">AI IN HR</Badge>
             </div>
 
             <p className="text-sm md:text-md text-slate-500 max-w-[580px] leading-relaxed font-light">
-              Data-driven HR Graduate with 1.5+ years of experience in high-growth environments. Specialised in <span className="font-semibold text-slate-800">International Recruitment and Global Operations</span>, leveraging HRIS analytics to solve complex people challenges while ensuring 100% compliance.
+              HR Systems Specialist with 1.5+ years of experience as a solo HRIS lead, driving end-to-end digital transformation for a global workforce. Specialised in <span className="font-semibold text-slate-800">HRIS migration, workflow automation, and AI-augmented people operations</span>, building the infrastructure that makes organisations run efficiently at scale.
             </p>
             
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 md:gap-6 pt-4">
@@ -86,8 +86,8 @@ export function Hero() {
                       1.5y
                    </div>
                    <div>
-                      <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-tight mb-1">Professional Experience</h3>
-                      <p className="text-xs md:text-slate-400 font-medium text-slate-500">High-growth environments</p>
+                      <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-tight mb-1">Solo HRIS Lead</h3>
+                      <p className="text-xs md:text-slate-400 font-medium text-slate-500">Global Organisation</p>
                    </div>
                 </div>
 
@@ -96,8 +96,8 @@ export function Hero() {
                       4+
                    </div>
                    <div>
-                      <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-tight mb-1">Global Reach</h3>
-                      <p className="text-xs md:text-slate-400 font-medium text-slate-500">Regions Managed</p>
+                      <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-tight mb-1">Countries Managed</h3>
+                      <p className="text-xs md:text-slate-400 font-medium text-slate-500">US, LATAM, EMEA, APAC</p>
                    </div>
                 </div>
 

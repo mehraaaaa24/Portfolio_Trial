@@ -1,50 +1,50 @@
 const experiences = [
   {
     title: "Human Resources Officer",
-    subtitle: "Leading HRIS Data Governance and end-to-end people operations for a global workforce.",
+    subtitle: "Sole HRIS lead for a global multi-national organisation, owning the entire people systems infrastructure.",
     company: "GABA Telepsychiatry",
     location: "Remote",
     period: "NOV 2024 – PRESENT",
     description: [
-      "Led HRIS Data Governance initiatives across multiple platforms, increasing reporting efficiency by 30%.",
-      "Owned end-to-end International Recruitment and people operations for employees across 4+ regions.",
-      "Maintained 100% data accuracy and Global Compliance in HRIS/ATS (BambooHR, ZohoRecruit).",
-      "Leveraged Generative AI tools to streamline drafting of contracts and policy documentation."
+      "Led end-to-end migration from BambooHR to Zoho People & Recruit — conducting cost-benefit analysis, architecting custom automation modules, and managing legacy data migration, delivering a 30% efficiency gain.",
+      "Directed full-cycle recruitment across 7+ countries (US, LATAM, Philippines, India, South Africa, Ireland) using AI-augmented sourcing workflows, reducing time-to-hire by 40%.",
+      "Designed and deployed a centralised digital supervisor training framework using Zoho Learn, automating weekly leadership development modules.",
+      "Functioned as sole system administrator for a multi-national workforce, maintaining 100% data integrity across diverse regional regulatory requirements.",
+      "Introduced pronouns and gender fluidity fields into recruitment forms as part of a proactive DEI-inclusive hiring framework."
     ]
   },
   {
     title: "Management Intern",
-    subtitle: "Supported people-related projects and employer branding initiatives with a focus on fast-paced learning.",
+    subtitle: "Supported employer branding and people-related operational projects.",
     company: "Rancho Labs",
     location: "Delhi, India",
     period: "FEB 2024 – APR 2024",
     description: [
-      "Achieved rapid progression to Subject Matter Expert within 30 days, demonstrating high learning agility.",
-      "Supported internal people-related projects resulting in a 10% improvement in lead generation.",
-      "Contributed to office experience initiatives and internal events to enhance workplace culture."
+      "Leveraged campaign analytics to optimise employer branding initiatives, improving candidate engagement and lead generation by 10%.",
+      "Contributed to internal people operations projects in a fast-paced startup environment."
     ]
   },
   {
     title: "HR and Admin Intern",
-    subtitle: "Managed high-volume HR administration and onboarding for interns.",
+    subtitle: "Built automated HR infrastructure for a growing startup team.",
     company: "The Investor Co.",
     location: "Delhi, India",
     period: "APR 2023 – JUL 2023",
     description: [
-      "Engineered a payroll database to streamline compensation tracking for 70+ personnel.",
-      "Managed onboarding operations for 70+ interns in a fast-moving startup environment."
+      "Architected a custom automated payroll database for 70+ employees, streamlining compensation tracking.",
+      "Managed high-volume digital onboarding operations in a fast-moving environment."
     ]
   },
   {
-    title: "Human Resources Intern",
-    subtitle: "Rapidly progressed to Subject Matter Expert in HR operations.",
+    title: "Subject Matter Expert, HR",
+    subtitle: "Rapidly progressed from intern to Subject Matter Expert within 30 days.",
     company: "BasketHunt Pvt. Ltd.",
     location: "Remote",
     period: "NOV 2022 – FEB 2023",
     description: [
-      "Supervised a team of 30+ interns, acting as mentor and first point of contact.",
-      "Managed employee and candidate casework through Freshdesk with professional resolution.",
-      "Built a strong foundation in HR operations and employee lifecycle support."
+      "Mentored and supervised a team of 30+ interns, acting as primary point of contact for HR operations.",
+      "Standardised HR SOPs to streamline the global onboarding experience.",
+      "Managed employee and candidate casework through Freshdesk with professional resolution."
     ]
   }
 ];
@@ -56,7 +56,7 @@ export function Experience() {
         <div className="mb-12 md:mb-20 text-center max-w-3xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-serif font-bold text-slate-900 mb-4 md:mb-6 tracking-tight">Professional Experience</h2>
           <p className="text-xs md:text-sm text-slate-500 font-light leading-relaxed">
-            A track record of taking ownership, improving processes, and supporting organizational growth.
+            A track record of building people systems from scratch, owning end-to-end HRIS operations, and delivering measurable efficiency gains.
           </p>
         </div>
 
