@@ -1,5 +1,4 @@
 import { Mail, Phone, MapPin, FileText } from "lucide-react";
-import resumePdf from "@assets/Vibhuti_Minghlani-_HR_Professional_1768332972472.pdf";
 
 export function Contact() {
   return (
@@ -49,7 +48,7 @@ export function Contact() {
 export function Footer() {
   const handleResumeClick = () => {
     const link = document.createElement('a');
-    link.href = resumePdf;
+    link.href = "/Vibhuti_Minghlani_Resume.pdf";
     link.download = 'Vibhuti_Minghlani_Resume.pdf';
     document.body.appendChild(link);
     link.click();
