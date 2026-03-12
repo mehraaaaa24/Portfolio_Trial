@@ -3,7 +3,7 @@ const experiences = [
     title: "Human Resources Officer",
     subtitle: "Sole HR lead owning the entire people function end-to-end, from systems architecture to people operations.",
     company: "GABA Telepsychiatry",
-    location: "Remote",
+    location: "Remote, US",
     period: "NOV 2024 – PRESENT",
     description: [
       "Led end-to-end migration from BambooHR to Zoho People & Recruit — conducting cost-benefit analysis, architecting custom automation modules, and managing legacy data migration, delivering a 30% efficiency gain.",

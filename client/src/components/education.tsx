@@ -1,5 +1,5 @@
 import { Badge } from "@/components/ui/badge";
-import { GraduationCap, Award } from "lucide-react";
+import { GraduationCap, Award, ExternalLink } from "lucide-react";
 
 export function Education() {
   return (
@@ -45,26 +45,51 @@ export function Education() {
             </div>
             
             <div className="space-y-4">
-              <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
-                <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">Associate Professional in Human Resources (aPHR)</h4>
-                <p className="text-slate-400 font-medium">HRCI • Feb 2026</p>
-              </div>
-              <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
-                <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">IBM Generative AI for HR Professionals</h4>
-                <p className="text-slate-400 font-medium">IBM • Feb 2026</p>
-              </div>
-              <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
-                <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">Workday HCM</h4>
-                <p className="text-slate-400 font-medium">Coursera • March 2026</p>
-              </div>
-              <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
-                <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">UK Employment Law & Recruitment Diploma</h4>
-                <p className="text-slate-400 font-medium">Udemy • Mar 2026</p>
-              </div>
-              <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
-                <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">GDPR & Data Protection</h4>
-                <p className="text-slate-400 font-medium">Measured Collective • Mar 2026</p>
-              </div>
+              <a href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/5ITXZNNYIP8U" target="_blank" rel="noopener noreferrer" className="block bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)] hover:border-[#0d9488]/30 transition-colors group">
+                <div className="flex justify-between items-start gap-4">
+                  <div>
+                    <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight group-hover:text-[#0d9488] transition-colors">Associate Professional in Human Resources (aPHR)</h4>
+                    <p className="text-slate-400 font-medium">HRCI • Feb 2026</p>
+                  </div>
+                  <ExternalLink size={20} className="text-slate-300 group-hover:text-[#0d9488] transition-colors shrink-0 mt-1" />
+                </div>
+              </a>
+              <a href="https://www.coursera.org/account/accomplishments/specialization/EKH3SXZ9FA41" target="_blank" rel="noopener noreferrer" className="block bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)] hover:border-[#0d9488]/30 transition-colors group">
+                <div className="flex justify-between items-start gap-4">
+                  <div>
+                    <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight group-hover:text-[#0d9488] transition-colors">IBM Generative AI for HR Professionals</h4>
+                    <p className="text-slate-400 font-medium">IBM • Feb 2026</p>
+                  </div>
+                  <ExternalLink size={20} className="text-slate-300 group-hover:text-[#0d9488] transition-colors shrink-0 mt-1" />
+                </div>
+              </a>
+              <a href="https://www.coursera.org/account/accomplishments/records/ZRRWT8WFLCFZ" target="_blank" rel="noopener noreferrer" className="block bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)] hover:border-[#0d9488]/30 transition-colors group">
+                <div className="flex justify-between items-start gap-4">
+                  <div>
+                    <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight group-hover:text-[#0d9488] transition-colors">Workday HCM</h4>
+                    <p className="text-slate-400 font-medium">Coursera • March 2026</p>
+                  </div>
+                  <ExternalLink size={20} className="text-slate-300 group-hover:text-[#0d9488] transition-colors shrink-0 mt-1" />
+                </div>
+              </a>
+              <a href="https://ude.my/UC-e8dcbb60-095a-4a0b-bca5-ded17ab357c0" target="_blank" rel="noopener noreferrer" className="block bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)] hover:border-[#0d9488]/30 transition-colors group">
+                <div className="flex justify-between items-start gap-4">
+                  <div>
+                    <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight group-hover:text-[#0d9488] transition-colors">UK Employment Law & Recruitment Diploma</h4>
+                    <p className="text-slate-400 font-medium">Udemy • Mar 2026</p>
+                  </div>
+                  <ExternalLink size={20} className="text-slate-300 group-hover:text-[#0d9488] transition-colors shrink-0 mt-1" />
+                </div>
+              </a>
+              <a href="https://wpstaging.measuredcollective.com/certificate-gdpr-foundations/?studentName=VmliaHV0aSBNaW5naGxhbmk%3D&date=MjAyNi0wMy0xMFQyMDo0NTo0Mi42NjVa" target="_blank" rel="noopener noreferrer" className="block bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)] hover:border-[#0d9488]/30 transition-colors group">
+                <div className="flex justify-between items-start gap-4">
+                  <div>
+                    <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight group-hover:text-[#0d9488] transition-colors">GDPR & Data Protection</h4>
+                    <p className="text-slate-400 font-medium">Measured Collective • Mar 2026</p>
+                  </div>
+                  <ExternalLink size={20} className="text-slate-300 group-hover:text-[#0d9488] transition-colors shrink-0 mt-1" />
+                </div>
+              </a>
               <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
                 <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">UK Employment Law</h4>
                 <p className="text-slate-400 font-medium">ACAS E-Learning • Mar 2026</p>
