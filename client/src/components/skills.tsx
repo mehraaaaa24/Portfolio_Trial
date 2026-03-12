@@ -9,17 +9,17 @@ const skillCategories = [
   {
     title: "Automation & AI",
     icon: <Users className="w-8 h-8 text-slate-900" />,
-    skills: ["Workflow Automation (Zoho Blueprint)", "Digital Onboarding Architecture", "AI-Augmented Sourcing", "GenAI Prompt Engineering (IBM Certified)", "Automated Training Frameworks", "Data Migration & Mapping"]
+    skills: ["Workflow Automation", "AI-Augmented Hiring", "GenAI Prompt Engineering (IBM Certified)", "Automated Training Frameworks", "Data Migration", "Custom Module Configuration", "People Analytics & Reporting", "HRIS Data Governance"]
   },
   {
-    title: "People Systems & Data",
+    title: "Tools & Interpersonal",
     icon: <BarChart3 className="w-8 h-8 text-slate-900" />,
-    skills: ["HRIS Data Governance", "People Analytics & Reporting", "Custom Module Configuration", "Dashboard Development", "100% Data Integrity Management", "HR Process Optimisation"]
+    skills: ["LinkedIn Recruiter", "MS Office Suite (Excel, PowerPoint, Outlook)", "Google Workspace", "Slack & MS Teams", "Smartsheet", "Stakeholder Management", "Conflict Resolution", "Disciplinary Documentation"]
   },
   {
     title: "Compliance & Governance",
     icon: <Globe className="w-8 h-8 text-slate-900" />,
-    skills: ["UK Employment Law (ACAS — In Progress)", "GDPR & Data Protection (Certified)", "US & Regional Compliance", "Right to Work Governance", "Global Workforce Administration", "Data Integrity (100% Accuracy)"]
+    skills: ["UK Employment Law (Certified)", "GDPR & Data Protection (Certified)", "US & UK Regional Compliance", "Global Workforce Administration", "HIPAA (Certified)", "100% Data Integrity Management"]
   }
 ];
 

@@ -31,11 +31,11 @@ export function Hero() {
               <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">HRIS IMPLEMENTATION</Badge>
               <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">WORKFLOW AUTOMATION</Badge>
               <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">PEOPLE SYSTEMS</Badge>
-              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">AI IN HR</Badge>
+              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">GLOBAL OPERATIONS</Badge>
             </div>
 
             <p className="text-sm md:text-md text-slate-500 max-w-[580px] leading-relaxed font-light">
-              HR Systems Specialist with 1.5+ years of experience as a solo HRIS lead, driving end-to-end digital transformation for a global workforce. Specialised in <span className="font-semibold text-slate-800">HRIS migration, workflow automation, and AI-augmented people operations</span>, building the infrastructure that makes organisations run efficiently at scale.
+              HR Systems Specialist with 1.5+ years of experience as a solo HRIS lead, driving end-to-end digital transformation for a global contingent workforce. Specialised in <span className="font-semibold text-slate-800">HRIS migration, workflow automation, and AI-augmented people operations</span>, building the infrastructure that makes organisations run efficiently at scale.
             </p>
             
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 md:gap-6 pt-4">
@@ -96,7 +96,7 @@ export function Hero() {
                       4+
                    </div>
                    <div>
-                      <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-tight mb-1">Countries Managed</h3>
+                      <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-tight mb-1">Regions Managed</h3>
                       <p className="text-xs md:text-slate-400 font-medium text-slate-500">US, LATAM, EMEA, APAC</p>
                    </div>
                 </div>

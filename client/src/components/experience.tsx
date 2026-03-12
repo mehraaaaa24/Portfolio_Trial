@@ -1,16 +1,18 @@
 const experiences = [
   {
     title: "Human Resources Officer",
-    subtitle: "Sole HRIS lead for a global multi-national organisation, owning the entire people systems infrastructure.",
+    subtitle: "Sole HR lead owning the entire people function end-to-end, from systems architecture to people operations.",
     company: "GABA Telepsychiatry",
     location: "Remote",
     period: "NOV 2024 – PRESENT",
     description: [
       "Led end-to-end migration from BambooHR to Zoho People & Recruit — conducting cost-benefit analysis, architecting custom automation modules, and managing legacy data migration, delivering a 30% efficiency gain.",
-      "Directed full-cycle recruitment across 7+ countries (US, LATAM, Philippines, India, South Africa, Ireland) using AI-augmented sourcing workflows, reducing time-to-hire by 40%.",
-      "Designed and deployed a centralised digital supervisor training framework using Zoho Learn, automating weekly leadership development modules.",
-      "Functioned as sole system administrator for a multi-national workforce, maintaining 100% data integrity across diverse regional regulatory requirements.",
-      "Introduced pronouns and gender fluidity fields into recruitment forms as part of a proactive DEI-inclusive hiring framework."
+      "Directed full-cycle recruitment across 7+ countries (US, LATAM, Philippines, India, South Africa, Ireland) using AI-augmented hiring workflows, reducing time-to-hire by 40%.",
+      "Designed and deployed a centralised digital supervisor training framework using Zoho Learn, automating weekly leadership development modules for leadership.",
+      "Managed the complete employee lifecycle: onboarding, contracts, disciplinary documentation, conflict resolution, and offboarding, as the sole HR function for a multi-national contingent workforce.",
+      "Maintained 100% data integrity across diverse regional regulatory requirements as the sole system administrator across all HR platforms.",
+      "Introduced pronouns and gender fluidity fields into recruitment forms and the organisation as part of a proactive DEI-inclusive hiring framework.",
+      "Served as the first point of contact for all employee relations matters, providing HR guidance and support across time zones and regions."
     ]
   },
   {
@@ -20,8 +22,8 @@ const experiences = [
     location: "Delhi, India",
     period: "FEB 2024 – APR 2024",
     description: [
-      "Leveraged campaign analytics to optimise employer branding initiatives, improving candidate engagement and lead generation by 10%.",
-      "Contributed to internal people operations projects in a fast-paced startup environment."
+      "Leveraged campaign analytics to optimise employer branding initiatives, improving engagement and lead generation by 10%.",
+      "Contributed to office experience initiatives and internal events to enhance workplace culture."
     ]
   },
   {
@@ -42,7 +44,7 @@ const experiences = [
     location: "Remote",
     period: "NOV 2022 – FEB 2023",
     description: [
-      "Mentored and supervised a team of 30+ interns, acting as primary point of contact for HR operations.",
+      "Mentored and supervised a team of 30+ interns, acting as the primary point of contact for HR operations.",
       "Standardised HR SOPs to streamline the global onboarding experience.",
       "Managed employee and candidate casework through Freshdesk with professional resolution."
     ]

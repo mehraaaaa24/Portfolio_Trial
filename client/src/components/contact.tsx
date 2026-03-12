@@ -36,7 +36,7 @@ export function Contact() {
             </div>
             <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-4">LOCATION</div>
             <div className="text-xl font-bold">London</div>
-            <div className="text-slate-400 text-sm mt-1">(Relocating from Delhi)</div>
+            <div className="text-slate-400 text-sm mt-1">(Relocating)</div>
           </div>
         </div>
 

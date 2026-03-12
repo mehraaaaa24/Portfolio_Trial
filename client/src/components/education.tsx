@@ -47,7 +47,7 @@ export function Education() {
             <div className="space-y-4">
               <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
                 <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">Associate Professional in Human Resources (aPHR)</h4>
-                <p className="text-slate-400 font-medium">HRCI • Jan 2026</p>
+                <p className="text-slate-400 font-medium">HRCI • Feb 2026</p>
               </div>
               <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
                 <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">IBM Generative AI for HR Professionals</h4>
@@ -55,11 +55,11 @@ export function Education() {
               </div>
               <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
                 <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">Workday HCM</h4>
-                <p className="text-slate-400 font-medium">Coursera • In Progress</p>
+                <p className="text-slate-400 font-medium">Coursera • March 2026</p>
               </div>
               <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
                 <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">UK Employment Law & Recruitment Diploma</h4>
-                <p className="text-slate-400 font-medium">Udemy • In Progress</p>
+                <p className="text-slate-400 font-medium">Udemy • Mar 2026</p>
               </div>
               <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
                 <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">GDPR & Data Protection</h4>
@@ -67,7 +67,7 @@ export function Education() {
               </div>
               <div className="bg-white rounded-[2.5rem] p-8 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
                 <h4 className="text-xl font-bold text-slate-900 mb-1 leading-tight">UK Employment Law</h4>
-                <p className="text-slate-400 font-medium">ACAS E-Learning • In Progress</p>
+                <p className="text-slate-400 font-medium">ACAS E-Learning • Mar 2026</p>
               </div>
             </div>
           </div>
