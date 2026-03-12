@@ -2,8 +2,10 @@ import { useState } from "react";
 import { NavBar } from "@/components/nav-bar";
 import { Footer } from "@/components/contact";
 import { Badge } from "@/components/ui/badge";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { ChevronDown, ChevronUp, Download } from "lucide-react";
 import { cn } from "@/lib/utils";
+import lgbtqResearchPdf from "@assets/Vibhuti_LGBTQ_Research.pdf";
 
 const projectsData = [
   {
@@ -29,12 +31,14 @@ const projectsData = [
   {
     title: "Diversity in Workforce 2025 — LGBTQ+ Inclusion Research",
     tag: "DEI Research & People Strategy",
-    summary: "Independent research into systemic barriers for LGBTQ+ individuals in the workforce, with a data-backed roadmap for executive leadership.",
+    summary: "Group research led by me into systemic barriers for LGBTQ+ individuals in the workforce, with a data-backed roadmap for executive leadership.",
     problem: "Despite growing awareness of DEI in organisations, LGBTQ+ individuals continue to face systemic barriers that are rarely addressed at the structural or policy level. Most DEI initiatives focus on surface-level representation metrics without addressing the underlying psychological safety, policy gaps, and bias embedded in recruitment and management practices.",
     approach: "Conducted an in-depth analysis of existing literature, workforce data, and case studies on LGBTQ+ inclusion in professional environments. Applied an intersectionality framework to understand compounding barriers faced by individuals at the intersection of multiple marginalised identities. Developed a psychological safety index to assess organisational readiness for inclusive practices. Translated findings into a practical, data-backed roadmap for executive leadership — identifying high-impact interventions across the employee lifecycle.",
     techStack: ["Intersectionality Framework", "Psychological Safety Index", "Inclusive Recruitment Architecture", "ATS Configuration (Gender Identity Fields)", "People Analytics", "DEI Policy Design", "Qualitative & Quantitative Research Methodology"],
     outcome: "Delivered a data-backed DEI roadmap adopted as a reference framework for executive decision-making. Directly influenced recruitment process design — pronoun and gender fluidity fields introduced into live hiring forms. Contributed to building a more inclusive hiring pipeline with measurable structural changes.",
-    reflections: "The research highlighted how much of DEI work is performative rather than structural. The most impactful changes are the unglamorous ones — changing a dropdown field in an ATS, rewriting a job description, updating a policy. I want to continue applying this thinking to systems design, where the infrastructure itself encodes inclusion rather than relying on individual goodwill."
+    reflections: "The research highlighted how much of DEI work is performative rather than structural. The most impactful changes are the unglamorous ones — changing a dropdown field in an ATS, rewriting a job description, updating a policy. I want to continue applying this thinking to systems design, where the infrastructure itself encodes inclusion rather than relying on individual goodwill.",
+    pdfLink: lgbtqResearchPdf,
+    pdfTitle: "Diversity_in_Workforce_LGBTQ.pdf"
   },
   {
     title: "Centralised Supervisor Training Framework — Zoho Learn",
@@ -135,6 +139,24 @@ export default function ProjectsPage() {
                           <h4 className="text-sm font-bold uppercase tracking-[0.15em] text-[#0d9488] mb-2">Reflections</h4>
                           <p className="text-slate-600 font-light leading-relaxed italic">"{project.reflections}"</p>
                         </div>
+
+                        {project.pdfLink && (
+                          <div className="pt-2">
+                            <a 
+                              href={project.pdfLink} 
+                              download={project.pdfTitle} 
+                              target="_blank" 
+                              rel="noopener noreferrer"
+                              onClick={(e) => e.stopPropagation()}
+                              className="inline-block"
+                            >
+                              <Button className="gap-2 bg-[#0d9488] hover:bg-[#0d9488]/90 text-white rounded-xl shadow-sm">
+                                <Download className="w-4 h-4" />
+                                Download Research Paper
+                              </Button>
+                            </a>
+                          </div>
+                        )}
                       </div>
                     )}
                   </div>
