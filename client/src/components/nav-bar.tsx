@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { useLocation } from "wouter";
 import { Menu, X, Download, FileText } from "lucide-react";
 import resumePdf from "@assets/Vibhuti_Minghlani-_HR_Professional_1768332972472.pdf";
 import { Button } from "@/components/ui/button";
@@ -7,6 +8,7 @@ import { cn } from "@/lib/utils";
 export function NavBar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [location, setLocation] = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -17,7 +19,26 @@ export function NavBar() {
   }, []);
 
   const scrollToSection = (id: string) => {
-    // If "About" is clicked, we scroll to "hero" section as it's the about/intro section
+    if (id === "projects") {
+      setLocation("/projects");
+      setIsMobileMenuOpen(false);
+      window.scrollTo(0, 0);
+      return;
+    }
+
+    if (location !== "/") {
+      setLocation("/");
+      setTimeout(() => {
+        const targetId = id === "about" ? "hero" : id;
+        const element = document.getElementById(targetId);
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+      setIsMobileMenuOpen(false);
+      return;
+    }
+
     const targetId = id === "about" ? "hero" : id;
     const element = document.getElementById(targetId);
     if (element) {
