@@ -1,0 +1,54 @@
+I need you to make the following specific changes to my portfolio website. Keep the exact same visual theme (colours, fonts, card style, layout architecture). Do not redesign anything — only make the changes listed below.
+
+1. HERO SECTION — Change these specific things:
+Remove the stat card that says "Solo HRIS Lead / Global Organisation" — replace it with: label "1 Migration" and subtitle "BambooHR → Zoho People"
+Replace the hero description paragraph with this exact text: People Operations professional with hands-on experience across the full contingent employee lifecycle, HRIS data governance, Employee Relations and multi-region recruitment. Completed an end-to-end HRIS migration and built workflow automations in live environments. Now focused on HRIS Analyst and People Systems Roles where operational rigour meets emerging technology.
+Change the tag pills from the current four to these three: "HRIS & Data Governance" | "Workflow Automation" | "People Operations"
+Remove "HRIS Implementation" as a pill — replace it with "HRIS & Data Governance" as above.
+
+2. SKILLS SECTION — Specific changes only:
+Under "HRIS & Systems" — remove "Zoho Learn" from the list. Keep everything else.
+Under "Automation & AI" — remove "Custom Module Configuration" and "Automated Training Frameworks" — replace them with these two: "Process Mapping & SOP Design" and "AI-Augmented Screening Workflows"
+Rename the "Tools & Interpersonal" column to "Collaboration & Tools" and remove "Disciplinary Documentation" and "Conflict Resolution" from this column entirely. Keep everything else.
+
+3. EXPERIENCE SECTION — Specific text changes:
+For GABA Telepsychiatry, replace the italic subtitle line with: "Sole HR function for a multi-region contingent workforce, owning operations, employee relations, and systems."
+Remove this bullet point entirely from GABA: "Directed full-cycle recruitment across 7+ countries (US, LATAM, Philippines, India, South Africa, Ireland) using AI-augmented hiring workflows, reducing time-to-hire by 40%."
+Replace it with: "Managed full-cycle recruitment across 7+ countries, coordinating screening, background checks, and offer administration, while integrating AI-assisted tools to reduce time-to-hire from 1 month to between 1 to 3 weeks."
+Remove this bullet point entirely from GABA: "Designed and deployed a centralised digital supervisor training framework using Zoho Learn, automating weekly leadership development modules for leadership."
+Remove this bullet from GABA: "Introduced pronouns and gender fluidity fields into recruitment forms and the organisation as part of a proactive DEI-inclusive hiring framework."
+Add this as a new bullet under GABA instead: "Configured custom fields and role-based access controls within Zoho People post-migration to align system architecture with organisational hierarchy."
+For The Investor Co., replace the italic subtitle with: "High-volume HR administration in a fast-moving startup — contracts, onboarding, and documentation at scale."
+Replace the bullet "Architected a custom automated payroll database for 70+ employees, streamlining compensation tracking" with: "Built a structured Excel-based payroll tracking database for 70+ contingent employees, standardising compensation records across a previously manual process."
+For BasketHunt, keep everything as-is.
+
+4. PROJECTS SECTION — Major changes:
+Keep Project 1 (BambooHR → Zoho Migration). Make one change: in the OUTCOME section, remove "30% increase in operational efficiency" and replace with "Measurable reduction in manual admin overhead. 100% data integrity maintained post-migration. Significant cost reduction through platform switch." 
+Keep Project 2 (Automated EOS Reminder System) — no changes needed
+Remove Project 3 (Diversity in Workforce 2025 — LGBTQ+ Inclusion Research) entirely. Remove the full accordion card.
+Add the following new project using the exact same accordion card format as the existing projects — Problem / Approach / Tech Stack / Outcome / Reflections structure:
+
+NEW PROJECT A:
+Title: "AI-Assisted Onboarding Workflow, Make + Airtable" Tag pill: "Workflow Automation" Summary line: "Designed and built a multi-step automated onboarding workflow using no-code tools, simulating what a Workday or Zoho native onboarding automation would look like in practice."
+PROBLEM: Manual onboarding processes require HR to repeat the same administrative steps for every new hire: collecting data, creating records, sending welcome communications, and generating task checklists. In small or scaling teams without a dedicated HRIS administrator, this becomes a consistent source of delay and human error.
+APPROACH: Mapped the full onboarding sequence from offer acceptance to day-one readiness. Built the workflow in Make (formerly Integromat) with Airtable as the employee record base. Trigger: a new row added in Airtable (simulating a new hire record created in an HRIS). Workflow steps: auto-generate a welcome email with role-specific details, create a 30/60/90 day onboarding checklist task set, and flag the record to the relevant line manager via a notification. Documented the equivalent Workday-native implementation alongside the build as a comparison.
+TECH STACK PILLS: Make (Integromat) | Airtable | Email Automation | Workflow Mapping | Workday HCM (conceptual equivalent)
+OUTCOME: End-to-end onboarding trigger-to-task workflow built and tested with zero manual intervention after initial setup. Identified three process steps that are commonly done manually in small teams that can be systematised in under two hours using no-code tools.
+REFLECTIONS: "The most useful part of this build was documenting the Workday equivalent alongside the Make version, it made clear that the logic is identical, only the interface differs. Understanding the underlying process is what transfers across platforms, not the tool knowledge itself."
+
+5. CONTACT SECTION — One change only:
+Remove the line "Open to roles offering Skilled Worker Visa sponsorship." from the subtitle paragraph under "Let's Connect."
+Replace the full subtitle with: "Currently based in Delhi. Actively exploring HRIS Analyst, People Operations, and HR Systems roles in London-based tech, finance and professional services firms with visa sponsorship. "
+
+In Location, currently it reflects London, change it to Delhi (Open to Relocation)
+
+6. SECTION ORDER — Rearrange the page scroll order to this sequence:
+Hero → About → Experience → Projects → Skills → Education & Certifications → Contact
+Move Skills to after Projects. Right now Skills appears before Experience. Experience and Projects should come first. Make the entire website a one-scroll page, instead of the current separate web pages for projects.
+
+7. ABOUT SECTION — if there is one, replace the body copy with:
+"I'm a People Operations professional who started in HR administration and moved toward systems and process design. My day-to-day has covered the full employee lifecycle: onboarding, offboarding, contracts, HRIS data governance, and recruitment administration across multiple regions. The part I keep returning to is the infrastructure layer: how workflows are built, where manual processes can be removed, and what the data is actually telling you. I have been building automation workflows and analytics projects outside of work to close the gap between where I am and where I want to be. I'm aiming to relocate to London to work with teams where that kind of thinking is expected, not unusual."
+
+Do not change any colours, fonts, card styles, button styles, animations, or spacing. Only make the specific text, content, and structural changes listed above. Confirm each section as you complete it.
+
+
