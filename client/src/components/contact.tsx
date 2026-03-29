@@ -7,7 +7,7 @@ export function Contact() {
         <div className="max-w-4xl mx-auto text-center mb-16 md:mb-24">
           <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6 md:mb-8 leading-tight">Let's Connect</h2>
           <p className="text-sm md:text-md text-slate-400 font-light leading-relaxed max-w-2xl mx-auto">
-            I'm currently based in Delhi and actively exploring HRIS Systems and People Operations opportunities in London. Open to roles offering Skilled Worker Visa sponsorship.
+            Currently based in Delhi. Actively exploring HRIS Analyst, People Operations, and HR Systems roles in London-based tech, finance and professional services firms with visa sponsorship. 
           </p>
         </div>
         
@@ -34,8 +34,8 @@ export function Contact() {
               <MapPin size={28} className="text-white" />
             </div>
             <div className="text-slate-500 uppercase tracking-widest text-xs font-bold mb-4">LOCATION</div>
-            <div className="text-xl font-bold">London</div>
-            <div className="text-slate-400 text-sm mt-1">(Relocating)</div>
+            <div className="text-xl font-bold">Delhi</div>
+            <div className="text-slate-400 text-sm mt-1">(Open to Relocation)</div>
           </div>
         </div>
 

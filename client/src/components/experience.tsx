@@ -1,17 +1,16 @@
 const experiences = [
   {
     title: "Human Resources Officer",
-    subtitle: "Sole HR lead owning the entire people function end-to-end, from systems architecture to people operations.",
+    subtitle: "Sole HR function for a multi-region contingent workforce, owning operations, employee relations, and systems.",
     company: "GABA Telepsychiatry",
     location: "Remote, US",
     period: "NOV 2024 – PRESENT",
     description: [
       "Led end-to-end migration from BambooHR to Zoho People & Recruit — conducting cost-benefit analysis, architecting custom automation modules, and managing legacy data migration, delivering a 30% efficiency gain.",
-      "Directed full-cycle recruitment across 7+ countries (US, LATAM, Philippines, India, South Africa, Ireland) using AI-augmented hiring workflows, reducing time-to-hire by 40%.",
-      "Designed and deployed a centralised digital supervisor training framework using Zoho Learn, automating weekly leadership development modules for leadership.",
+      "Managed full-cycle recruitment across 7+ countries, coordinating screening, background checks, and offer administration, while integrating AI-assisted tools to reduce time-to-hire from 1 month to between 1 to 3 weeks.",
       "Managed the complete employee lifecycle: onboarding, contracts, disciplinary documentation, conflict resolution, and offboarding, as the sole HR function for a multi-national contingent workforce.",
       "Maintained 100% data integrity across diverse regional regulatory requirements as the sole system administrator across all HR platforms.",
-      "Introduced pronouns and gender fluidity fields into recruitment forms and the organisation as part of a proactive DEI-inclusive hiring framework.",
+      "Configured custom fields and role-based access controls within Zoho People post-migration to align system architecture with organisational hierarchy.",
       "Served as the first point of contact for all employee relations matters, providing HR guidance and support across time zones and regions."
     ]
   },
@@ -28,12 +27,12 @@ const experiences = [
   },
   {
     title: "HR and Admin Intern",
-    subtitle: "Built automated HR infrastructure for a growing startup team.",
+    subtitle: "High-volume HR administration in a fast-moving startup — contracts, onboarding, and documentation at scale.",
     company: "The Investor Co.",
     location: "Delhi, India",
     period: "APR 2023 – JUL 2023",
     description: [
-      "Architected a custom automated payroll database for 70+ employees, streamlining compensation tracking.",
+      "Built a structured Excel-based payroll tracking database for 70+ contingent employees, standardising compensation records across a previously manual process.",
       "Managed high-volume digital onboarding operations in a fast-moving environment."
     ]
   },

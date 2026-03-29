@@ -4,17 +4,17 @@ const skillCategories = [
   {
     title: "HRIS & Systems",
     icon: <Layout className="w-8 h-8 text-slate-900" />,
-    skills: ["Zoho People & Recruit", "BambooHR", "Workday (HCM Basics)", "OrangeHRM", "TestGorilla", "Zoho Learn", "Freshdesk"]
+    skills: ["Zoho People & Recruit", "BambooHR", "Workday (HCM Basics)", "OrangeHRM", "TestGorilla", "Freshdesk"]
   },
   {
     title: "Automation & AI",
     icon: <Users className="w-8 h-8 text-slate-900" />,
-    skills: ["Workflow Automation", "AI-Augmented Hiring", "GenAI Prompt Engineering (IBM Certified)", "Automated Training Frameworks", "Data Migration", "Custom Module Configuration", "People Analytics & Reporting", "HRIS Data Governance"]
+    skills: ["Workflow Automation", "AI-Augmented Hiring", "GenAI Prompt Engineering (IBM Certified)", "Process Mapping & SOP Design", "Data Migration", "AI-Augmented Screening Workflows", "People Analytics & Reporting", "HRIS Data Governance"]
   },
   {
-    title: "Tools & Interpersonal",
+    title: "Collaboration & Tools",
     icon: <BarChart3 className="w-8 h-8 text-slate-900" />,
-    skills: ["LinkedIn Recruiter", "MS Office Suite (Excel, PowerPoint, Outlook)", "Google Workspace", "Slack & MS Teams", "Smartsheet", "Stakeholder Management", "Conflict Resolution", "Disciplinary Documentation"]
+    skills: ["LinkedIn Recruiter", "MS Office Suite (Excel, PowerPoint, Outlook)", "Google Workspace", "Slack & MS Teams", "Smartsheet", "Stakeholder Management"]
   },
   {
     title: "Compliance & Governance",

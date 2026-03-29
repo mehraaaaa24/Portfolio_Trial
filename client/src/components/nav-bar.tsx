@@ -18,17 +18,10 @@ export function NavBar() {
   }, []);
 
   const scrollToSection = (id: string) => {
-    if (id === "projects") {
-      setLocation("/projects");
-      setIsMobileMenuOpen(false);
-      window.scrollTo(0, 0);
-      return;
-    }
-
     if (location !== "/") {
       setLocation("/");
       setTimeout(() => {
-        const targetId = id === "about" ? "hero" : id;
+        const targetId = id === "about" ? "about" : id;
         const element = document.getElementById(targetId);
         if (element) {
           element.scrollIntoView({ behavior: "smooth" });
@@ -38,7 +31,7 @@ export function NavBar() {
       return;
     }
 
-    const targetId = id === "about" ? "hero" : id;
+    const targetId = id === "about" ? "about" : id;
     const element = document.getElementById(targetId);
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });

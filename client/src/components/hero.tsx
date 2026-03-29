@@ -27,14 +27,13 @@ export function Hero() {
             </h1>
 
             <div className="flex flex-wrap gap-2 md:gap-3 pt-2">
-              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">HRIS IMPLEMENTATION</Badge>
+              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">HRIS & DATA GOVERNANCE</Badge>
               <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">WORKFLOW AUTOMATION</Badge>
-              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">PEOPLE SYSTEMS</Badge>
-              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">GLOBAL OPERATIONS</Badge>
+              <Badge variant="outline" className="rounded-full px-4 md:px-5 py-1.5 md:py-2 uppercase text-[9px] md:text-[10px] tracking-[0.15em] font-bold border-slate-300 text-slate-500 bg-white/50">PEOPLE OPERATIONS</Badge>
             </div>
 
             <p className="text-sm md:text-md text-slate-500 max-w-[580px] leading-relaxed font-light">
-              HR Systems Specialist with 1.5+ years of experience as a solo HRIS lead, driving end-to-end digital transformation for a global contingent workforce. Specialised in <span className="font-semibold text-slate-800">HRIS migration, workflow automation, and AI-augmented people operations</span>, building the infrastructure that makes organisations run efficiently at scale.
+              People Operations professional with hands-on experience across the full contingent employee lifecycle, HRIS data governance, Employee Relations and multi-region recruitment. Completed an end-to-end HRIS migration and built workflow automations in live environments. Now focused on HRIS Analyst and People Systems Roles where operational rigour meets emerging technology.
             </p>
             
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 md:gap-6 pt-4">
@@ -82,11 +81,11 @@ export function Hero() {
 
                 <div className="flex items-center gap-5 md:gap-7 relative z-10">
                    <div className="w-14 h-14 md:w-[72px] md:h-[72px] rounded-full bg-[#dbeafe] flex items-center justify-center text-[#1e40af] font-bold text-lg md:text-2xl shrink-0">
-                      1.5y
+                      1
                    </div>
                    <div>
-                      <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-tight mb-1">Solo HRIS Lead</h3>
-                      <p className="text-xs md:text-slate-400 font-medium text-slate-500">Global Organisation</p>
+                      <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-tight mb-1">Migration</h3>
+                      <p className="text-xs md:text-slate-400 font-medium text-slate-500">BambooHR → Zoho People</p>
                    </div>
                 </div>
 
