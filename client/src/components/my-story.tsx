@@ -2,12 +2,12 @@ import { Badge } from "@/components/ui/badge";
 
 export function MyStory() {
   return (
-    <section id="about" className="py-16 md:py-24 bg-white">
+    <section id="about" className="py-[50px] md:py-[72px] bg-white">
       <div className="container mx-auto px-6 md:px-20">
         <div className="flex flex-col md:flex-row gap-12 items-center md:items-start max-w-[1000px] mx-auto">
           
           <div className="w-full md:w-1/3 flex flex-col items-center shrink-0">
-            <div className="w-48 h-48 md:w-64 md:h-64 rounded-full md:rounded-[2.5rem] border-4 border-[#0d9488]/10 overflow-hidden bg-slate-50 mb-4 flex items-center justify-center relative shadow-sm">
+            <div className="w-[270px] h-[270px] md:w-[360px] md:h-[360px] rounded-full md:rounded-[2.5rem] border-4 border-[#0d9488]/10 overflow-hidden bg-slate-50 mb-4 flex items-center justify-center relative shadow-sm">
               <img 
                 src="/profile.jpeg" 
                 alt="Vibhuti Minghlani" 
