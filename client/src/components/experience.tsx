@@ -6,12 +6,11 @@ const experiences = [
     location: "Remote, US",
     period: "NOV 2024 – PRESENT",
     description: [
-      "Led end-to-end migration from BambooHR to Zoho People & Recruit — conducting cost-benefit analysis, architecting custom automation modules, and managing legacy data migration, delivering a 30% efficiency gain.",
+      "Led end-to-end migration from BambooHR to Zoho People & Recruit; conducting cost-benefit analysis, architecting custom automation modules, and managing legacy data migration, delivering a 30% efficiency gain.",
+      "Configured custom fields and role-based access controls within Zoho People post-migration to align system architecture with organisational hierarchy.",
       "Managed full-cycle recruitment across 7+ countries, coordinating screening, background checks, and offer administration, while integrating AI-assisted tools to reduce time-to-hire from 1 month to between 1 to 3 weeks.",
       "Managed the complete employee lifecycle: onboarding, contracts, disciplinary documentation, conflict resolution, and offboarding, as the sole HR function for a multi-national contingent workforce.",
-      "Maintained 100% data integrity across diverse regional regulatory requirements as the sole system administrator across all HR platforms.",
-      "Configured custom fields and role-based access controls within Zoho People post-migration to align system architecture with organisational hierarchy.",
-      "Served as the first point of contact for all employee relations matters, providing HR guidance and support across time zones and regions."
+      "Maintained 100% data integrity across diverse regional regulatory requirements as the sole system administrator across all HR platforms."
     ]
   },
   {
@@ -27,7 +26,7 @@ const experiences = [
   },
   {
     title: "HR and Admin Intern",
-    subtitle: "High-volume HR administration in a fast-moving startup — contracts, onboarding, and documentation at scale.",
+    subtitle: "High-volume HR administration in a fast-moving startup; contracts, onboarding, and documentation at scale.",
     company: "The Investor Co.",
     location: "Delhi, India",
     period: "APR 2023 – JUL 2023",

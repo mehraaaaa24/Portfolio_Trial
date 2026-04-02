@@ -73,7 +73,7 @@ export function Projects() {
         <div className="mb-12 md:mb-20 text-center max-w-3xl mx-auto pt-4">
           <h2 className="text-2xl md:text-3xl font-serif font-bold text-slate-900 mb-4 md:mb-6 tracking-tight">Projects</h2>
           <p className="text-xs md:text-sm text-slate-500 font-light leading-relaxed">
-            End-to-end systems work — documented as case studies. Each project represents a real business problem, a technical solution, and a measurable outcome.
+            End-to-end systems work, documented as projects and case studies. Each project represents a real business problem, a technical solution, and a measurable outcome.
           </p>
         </div>
 
