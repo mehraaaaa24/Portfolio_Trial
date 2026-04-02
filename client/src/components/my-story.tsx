@@ -3,20 +3,20 @@ import { Badge } from "@/components/ui/badge";
 export function MyStory() {
   return (
     <section id="about" className="py-[50px] md:py-[72px] bg-white">
-      <div className="container mx-auto px-6 md:px-20">
-        <div className="flex flex-col md:flex-row gap-12 items-center md:items-start max-w-[1000px] mx-auto">
+      <div className="w-full max-w-[1400px] mx-auto px-6 md:px-12">
+        <div className="flex flex-col md:flex-row gap-8 lg:gap-16 items-center md:items-start w-full">
           
-          <div className="w-full md:w-1/3 flex flex-col items-center shrink-0">
+          <div className="w-full md:w-2/5 flex flex-col items-center shrink-0">
             <div className="w-[270px] h-[270px] md:w-[360px] md:h-[360px] rounded-full md:rounded-[2.5rem] border-4 border-[#0d9488]/10 overflow-hidden bg-slate-50 mb-4 flex items-center justify-center relative shadow-sm">
               <img 
                 src="/profile.jpeg" 
                 alt="Vibhuti Minghlani" 
-                className="w-full h-full object-cover object-top"
+                className="w-full h-full object-cover object-[center_30%] scale-[1.6]"
               />
             </div>
           </div>
 
-          <div className="w-full md:w-2/3 space-y-6">
+          <div className="w-full md:w-3/5 space-y-6">
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900 tracking-tight">My Story</h2>
             
             <div className="space-y-4 text-slate-600 leading-relaxed font-light text-[15px] md:text-[17px]">
