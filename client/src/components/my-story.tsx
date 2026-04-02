@@ -9,14 +9,11 @@ export function MyStory() {
           <div className="w-full md:w-1/3 flex flex-col items-center shrink-0">
             <div className="w-48 h-48 md:w-64 md:h-64 rounded-full md:rounded-[2.5rem] border-4 border-[#0d9488]/10 overflow-hidden bg-slate-50 mb-4 flex items-center justify-center relative shadow-sm">
               <img 
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800" 
-                alt="Vibhuti Minghlani placeholder" 
-                className="w-full h-full object-cover opacity-40 grayscale"
+                src="/profile.jpeg" 
+                alt="Vibhuti Minghlani" 
+                className="w-full h-full object-cover object-top"
               />
             </div>
-            <p className="text-[11px] text-slate-400 text-center font-medium max-w-[200px] leading-relaxed">
-              📷 Add your photo in Replit by replacing the placeholder image src
-            </p>
           </div>
 
           <div className="w-full md:w-2/3 space-y-6">
