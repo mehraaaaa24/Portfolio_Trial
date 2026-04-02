@@ -1,0 +1,33 @@
+Make the following three additions to the site. Keep the exact same colour theme and fonts throughout. Do not touch the Projects section.
+
+ADDITION 1: "My Story" Section
+Insert a new section called "My Story" between the Hero section and the Experience section (so the order becomes: Hero → My Story → Experience → Projects → Skills → Education → Contact).
+Design it as a two-column layout (on desktop): left column has my photo, right column has the text content. On mobile, stack vertically with photo on top.
+Photo: display a circular or softly rounded-square photo placeholder with a subtle teal border/ring. Label it with text underneath: "📷 Add your photo in Replit by replacing the placeholder image src". I will swap in my actual photo file myself.
+Right column content — use this exact copy:
+Heading: My Story
+Body: I was 16 when I realised I did not want to be an English Professor anymore, I wanted to be someone else,  doing something not so monotonous. I explored different career options: journalism, psychology, law and ended up reading about HR and falling in love with it. I knew I had always been a great communicator, and I loved talking to people and solving problems, so I put my dream of Delhi University away and enrolled in BBA at a Technological University (stupid, right?). 
+But this stupid move gave me the chance to do internships and grow in a tech environment, which I'd have never gotten had I gone with the original plan. I learnt about ATS, full cycle recruitment, employee relations, contract documentation, the difference between contracts and addenda. 
+
+One random day in January 2026, I discovered Replit and created my first website, and I realised I loved Tech more than I knew, so I started learning and building towards automations and AI in Human Resources. 
+I have 1.5+ years of experience, where I hired from 4 diverse regions, recruited 20+ new hires, managed end-to-end recruitment, handled workplace conflicts and introduced diversity initiatives in my current role. My current goal is to work in an environment which is a pioneer in automating HR processes across all domains, increase efficiency and reduce the manual repetitive tasks.
+
+Regards, 
+Vibhuti Minghlani
+Below the body text, add two "fun fact" pills (small, rounded, light teal background, dark text — playful style):
+"📚 Learning Italian (very slowly)"
+"📚 Loves fixing things"
+These pills should sit in a small horizontal row beneath the paragraph, left-aligned.
+Below the fun fact pills, add a small "Currently Reading / Learning" strip — a subtle light card with this text: Currently: Make automation builds | Claude 101 
+ADDITION 2: Floating Quick-Nav Pill
+Add a floating navigation element that appears after the user scrolls past the hero section (hidden on initial load, fades in after 300px scroll).
+Style it as a compact horizontal pill bar — dark background (same dark navy as the contact section footer), white text, fixed position at the bottom-centre of the screen, z-index above everything else, with a subtle drop shadow.
+It should contain these clickable anchor links that smooth-scroll to each section:  My Story · Experience · Projects · Skills · Contact
+On mobile, make it slightly smaller but keep it visible. It should not cover the main content — give it enough bottom margin to sit just above the very bottom edge of the screen.
+
+ADDITION 3: Contact Section — Copy Buttons
+In the existing Contact section, on the Email card and the Phone card, add a small "Copy" icon button (clipboard icon, small, sits to the right of the email/phone text).
+When clicked: copy the text to clipboard, and briefly show a small green tooltip or badge that says "Copied! ✓" for 1.5 seconds, then disappears. No page reload, no alert box — just the inline tooltip animation.
+Keep the card layout exactly the same otherwise.
+
+That's everything. Do not change any other section. Confirm each addition as you complete it.
