@@ -3,5 +3,8 @@ type ModuleMap = Record<string, () => Promise<Record<string, unknown>>>;
 export const modules: ModuleMap = {
   "./components/mockups/hero-bento/Current.tsx": () => import("../components/mockups/hero-bento/Current.tsx"),
   "./components/mockups/hero-bento/Option1.tsx": () => import("../components/mockups/hero-bento/Option1.tsx"),
-  "./components/mockups/hero-bento/Option2.tsx": () => import("../components/mockups/hero-bento/Option2.tsx")
+  "./components/mockups/hero-bento/Option2.tsx": () => import("../components/mockups/hero-bento/Option2.tsx"),
+  "./components/mockups/hero-bento/Option3.tsx": () => import("../components/mockups/hero-bento/Option3.tsx"),
+  "./components/mockups/hero-bento/Option4.tsx": () => import("../components/mockups/hero-bento/Option4.tsx"),
+  "./components/mockups/hero-bento/Option5.tsx": () => import("../components/mockups/hero-bento/Option5.tsx")
 };
