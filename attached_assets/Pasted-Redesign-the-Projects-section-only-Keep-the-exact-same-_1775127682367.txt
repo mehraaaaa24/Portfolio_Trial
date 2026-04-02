@@ -1,0 +1,44 @@
+Redesign the Projects section only. Keep the exact same colour theme, fonts, and overall site style. Do not touch any other section.
+Replace the current accordion/expanded text cards with this new layout:
+Create a 3-column grid of project cards (responsive — stacks to 1 column on mobile). Each card should be compact and visual — not a wall of text. Here is the exact design for each card:
+Each project card contains:
+A coloured icon or emoji at the top (large, centred — use these: 🔄 for the Migration project, ⚡ for the EOS Reminder project, 🤖 for the AI Onboarding project, 📊 for the Analytics Dashboard project)
+The project title in bold (shorter version — see titles below)
+A single-sentence description underneath (see copy below)
+A tag pill in teal (same style as existing pills on the site)
+A button at the bottom that says "View Project→" in the existing dark button style
+When the user clicks "View Project→", open a modal overlay (a pop-up that appears over the page with a dark semi-transparent backdrop). The modal should:
+Have a white card in the centre, max-width 680px, with rounded corners and padding
+Have an X close button in the top right corner
+Be closeable by clicking the backdrop or pressing Escape
+Contain the full case study content in this structure: a coloured tag pill at top, then the title, then sections labelled PROBLEM / APPROACH / TECH STACK / OUTCOME / REFLECTIONS — each as a clearly spaced block
+Tech stack items should appear as small pill badges (same teal outline style)
+The REFLECTIONS section should be in italic inside a subtle light-green tinted box (same as the current reflections styling)
+If the project has a download or view button (like the Analytics Dashboard), include it at the bottom of the modal in teal button style
+Use this exact content for each card and its modal:
+
+CARD 1: Icon: 🔄 Title: "HRIS Migration" One-liner: "Full platform migration from BambooHR to Zoho People for a multi-region contingent workforce." Tag: "HRIS Migration & Implementation" Button: "View Project →"
+Modal content: Title: BambooHR → Zoho People, Full HRIS Migration
+PROBLEM: BambooHR was disproportionately expensive for an organisation under 50 contingent workers and offered limited automation relative to its cost. A leaner, more cost-effective HRIS with stronger automation support was needed.
+APPROACH: Conducted a full cost-benefit analysis comparing multiple platforms. Designed the data schema for Zoho People, mapping all existing fields from BambooHR and identifying gaps. Performed full data sanitisation and normalisation before migration. Executed the legacy data import in phases, validating each batch against source records. Conducted post-migration UAT across all modules. Set up role-based access controls (RBAC) aligned to organisational hierarchy.
+TECH STACK PILLS: Zoho People | Zoho Recruit | BambooHR | Zoho Blueprint (Workflow Automation) | Custom Module Configuration | Data Schema Mapping | Field Normalisation & Legacy Data Sanitisation | Role-Based Access Control (RBAC) | Post-Migration UAT | CSV Data Migration
+OUTCOME: 100% data integrity maintained post-migration. Measurable reduction in manual admin overhead. Significant cost reduction through platform switch with no loss of functionality.
+REFLECTIONS (italic in tinted box): "With more time, I would have built a more structured pre-migration validation checklist to catch data inconsistencies earlier, rather than resolving them batch by batch. I would also have documented a clearer rollback plan as a contingency. The biggest lesson was that data preparation is the most critical phase."
+
+CARD 2: Icon: ⚡ Title: "Workflow Automation" One-liner: "Automated a daily cross-departmental reminder system, eliminating manual follow-up entirely." Tag: "Workflow Automation" Button: "View Project →"
+Modal content: Title: Automated EOS Reminder System, Smartsheet & Zoho
+PROBLEM: Each department maintained its own overdue task tracker on Smartsheet, requiring daily manual reminders from HR to ensure teams filled them in before end of shift. Inconsistent compliance across departments and time zones.
+APPROACH: Mapped the existing manual reminder process to understand timing, audience, and frequency. Configured a scheduled automation in Zoho to send a standardised reminder email to all relevant department members daily before end of shift, prompting them to update their Smartsheet tracker. Set up on a recurring daily schedule with no manual trigger required.
+TECH STACK PILLS: Zoho Automation | Scheduled Email Automation | Smartsheet | Recurring Workflow Configuration | Dynamic Email Templates
+OUTCOME: Eliminated daily manual reminder sending entirely. Improved consistency of tracker completion across departments and time zones. Freed up HR and operations time previously spent on manual follow-up.
+REFLECTIONS (italic in tinted box): "This was a straightforward automation but an important one, it illustrated how much time organisations lose to small, repetitive manual tasks that can be systemised in under an hour. The next iteration would trigger directly from Smartsheet itself when tasks remain overdue past a set threshold, rather than sending a blanket daily reminder regardless of tracker status."
+
+CARD 3: Icon: 🤖 Title: "AI Onboarding Workflow" One-liner: "Built a trigger-based onboarding automation using Make and Airtable, zero manual steps post-setup." Tag: "Workflow Automation" Button: "View Project →"
+Modal content: Title: AI-Assisted Onboarding Workflow, Make + Airtable
+PROBLEM: Manual onboarding requires HR to repeat the same administrative steps for every new hire; collecting data, creating records, sending welcome communications, generating checklists. In scaling teams without a dedicated HRIS admin, this becomes a consistent source of delay and error.
+APPROACH: Mapped the full onboarding sequence from offer acceptance to day-one readiness. Built the workflow in Make (formerly Integromat) with Airtable as the employee record base. Trigger: new row added in Airtable (simulating a new hire record). Workflow: auto-generate a welcome email with role-specific details, create a 30/60/90 day onboarding checklist, and notify the relevant line manager. Documented the Workday-native equivalent implementation alongside the build as a direct comparison.
+TECH STACK PILLS: Make (Integromat) | Airtable | Email Automation | Workflow Mapping | Workday HCM (conceptual equivalent)
+OUTCOME: End-to-end onboarding workflow built and tested with zero manual intervention after setup. Identified three process steps commonly done manually in small teams that can be systemised in under two hours using no-code tools.
+REFLECTIONS (italic in tinted box): "The most useful part was documenting the Workday equivalent alongside the Make version, it made clear that the logic is identical, only the interface differs. Understanding the underlying process is what transfers across platforms, not the tool knowledge itself."
+
+Make sure all three modals are smooth, fade-in animation when opening, fade-out when closing. The page behind should not scroll while a modal is open. On mobile, the modal should take up 95% of screen width and be scrollable inside.
