@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { X, ArrowRight } from "lucide-react";
+import { X, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 type ProjectData = {
@@ -68,6 +68,22 @@ const projectsData: ProjectData[] = [
 
 export function Projects() {
   const [selectedProject, setSelectedProject] = useState<number | null>(null);
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  // Reset image index when opening a new project
+  useEffect(() => {
+    if (selectedProject !== null) {
+      setCurrentImageIndex(0);
+    }
+  }, [selectedProject]);
+
+  const nextImage = (imagesLength: number) => {
+    setCurrentImageIndex((prev) => (prev + 1) % imagesLength);
+  };
+
+  const prevImage = (imagesLength: number) => {
+    setCurrentImageIndex((prev) => (prev - 1 + imagesLength) % imagesLength);
+  };
 
   // Handle escape key to close modal
   useEffect(() => {
@@ -185,13 +201,48 @@ export function Projects() {
               {projectsData[selectedProject].images && (
                 <div>
                   <h4 className="text-sm font-bold uppercase tracking-[0.15em] text-slate-900 mb-4">Process Visuals</h4>
-                  <div className="flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory hide-scrollbar">
-                    {projectsData[selectedProject].images.map((src, i) => (
-                      <div key={i} className="min-w-[80%] md:min-w-[60%] shrink-0 snap-center rounded-xl overflow-hidden border border-slate-100 shadow-sm">
-                        <img src={src} alt={`Process step ${i + 1}`} className="w-full h-auto object-cover" />
-                      </div>
-                    ))}
+                  
+                  <div className="relative rounded-xl overflow-hidden border border-slate-100 shadow-sm bg-slate-50 group">
+                    <div className="relative aspect-video w-full flex items-center justify-center">
+                      <img 
+                        src={projectsData[selectedProject].images[currentImageIndex]} 
+                        alt={`Process step ${currentImageIndex + 1}`} 
+                        className="max-w-full max-h-full object-contain p-2" 
+                      />
+                    </div>
+                    
+                    {projectsData[selectedProject].images.length > 1 && (
+                      <>
+                        <button 
+                          onClick={() => prevImage(projectsData[selectedProject].images!.length)}
+                          className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/80 hover:bg-white text-slate-700 shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+                          aria-label="Previous image"
+                        >
+                          <ChevronLeft className="w-5 h-5" />
+                        </button>
+                        <button 
+                          onClick={() => nextImage(projectsData[selectedProject].images!.length)}
+                          className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/80 hover:bg-white text-slate-700 shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+                          aria-label="Next image"
+                        >
+                          <ChevronRight className="w-5 h-5" />
+                        </button>
+                        
+                        <div className="absolute bottom-3 left-1/2 -translate-y-1/2 flex gap-1.5 px-3 py-1.5 rounded-full bg-black/20 backdrop-blur-sm">
+                          {projectsData[selectedProject].images.map((_, i) => (
+                            <div 
+                              key={i} 
+                              className={cn(
+                                "w-1.5 h-1.5 rounded-full transition-all",
+                                i === currentImageIndex ? "bg-white w-3" : "bg-white/50"
+                              )}
+                            />
+                          ))}
+                        </div>
+                      </>
+                    )}
                   </div>
+
                   {projectsData[selectedProject].workdayEquivalent && (
                     <div className="mt-4 p-5 bg-slate-50 rounded-xl border border-slate-100">
                       <h5 className="text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Enterprise Context</h5>
