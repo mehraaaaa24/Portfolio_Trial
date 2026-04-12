@@ -4,7 +4,22 @@ import { Button } from "@/components/ui/button";
 import { X, ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-const projectsData = [
+type ProjectData = {
+  icon: string;
+  cardTitle: string;
+  oneLiner: string;
+  modalTitle: string;
+  tag: string;
+  problem: string;
+  approach: string;
+  techStack: string[];
+  outcome: string;
+  reflections: string;
+  images?: string[];
+  workdayEquivalent?: string;
+};
+
+const projectsData: ProjectData[] = [
   {
     icon: "🔄",
     cardTitle: "HRIS Migration",
@@ -39,7 +54,15 @@ const projectsData = [
     approach: "Mapped the full onboarding sequence from offer acceptance to day-one readiness. Built the workflow in Make (formerly Integromat) with Airtable as the employee record base. Trigger: new row added in Airtable (simulating a new hire record). Workflow: auto-generate a welcome email with role-specific details, create a 30/60/90 day onboarding checklist, and notify the relevant line manager. Documented the Workday-native equivalent implementation alongside the build as a direct comparison.",
     techStack: ["Make (Integromat)", "Airtable", "Email Automation", "Workflow Mapping", "Workday HCM (conceptual equivalent)"],
     outcome: "End-to-end onboarding workflow built and tested with zero manual intervention after setup. Identified three process steps commonly done manually in small teams that can be systemised in under two hours using no-code tools.",
-    reflections: "The most useful part was documenting the Workday equivalent alongside the Make version, it made clear that the logic is identical, only the interface differs. Understanding the underlying process is what transfers across platforms, not the tool knowledge itself."
+    reflections: "The most useful part was documenting the Workday equivalent alongside the Make version, it made clear that the logic is identical, only the interface differs. Understanding the underlying process is what transfers across platforms, not the tool knowledge itself.",
+    images: [
+      "/project3/make-flow.png",
+      "/project3/airtable-new-hires.png",
+      "/project3/airtable-tasks.png",
+      "/project3/email-employee.png",
+      "/project3/email-manager.png"
+    ],
+    workdayEquivalent: "The equivalent in Workday would use the Onboarding worklet triggered by a hire event in Core HCM, automatically assigning task groups to the new hire, manager, and IT based on the job profile. The logic is identical to what I built here: a trigger, conditional routing, task assignment, and notifications. The process architecture is the same, just different platforms."
   }
 ];
 
@@ -158,6 +181,27 @@ export function Projects() {
                 <h4 className="text-sm font-bold uppercase tracking-[0.15em] text-slate-900 mb-2">Outcome</h4>
                 <p className="text-slate-600 font-light leading-relaxed">{projectsData[selectedProject].outcome}</p>
               </div>
+
+              {projectsData[selectedProject].images && (
+                <div>
+                  <h4 className="text-sm font-bold uppercase tracking-[0.15em] text-slate-900 mb-4">Process Visuals</h4>
+                  <div className="flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory hide-scrollbar">
+                    {projectsData[selectedProject].images.map((src, i) => (
+                      <div key={i} className="min-w-[80%] md:min-w-[60%] shrink-0 snap-center rounded-xl overflow-hidden border border-slate-100 shadow-sm">
+                        <img src={src} alt={`Process step ${i + 1}`} className="w-full h-auto object-cover" />
+                      </div>
+                    ))}
+                  </div>
+                  {projectsData[selectedProject].workdayEquivalent && (
+                    <div className="mt-4 p-5 bg-slate-50 rounded-xl border border-slate-100">
+                      <h5 className="text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Enterprise Context</h5>
+                      <p className="text-sm text-slate-600 font-light leading-relaxed">
+                        {projectsData[selectedProject].workdayEquivalent}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              )}
               
               <div className="bg-[#f0fdf4]/50 rounded-2xl p-6 border border-[#0d9488]/10">
                 <h4 className="text-sm font-bold uppercase tracking-[0.15em] text-[#0d9488] mb-2">Reflections</h4>
