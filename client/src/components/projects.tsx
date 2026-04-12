@@ -69,11 +69,13 @@ const projectsData: ProjectData[] = [
 export function Projects() {
   const [selectedProject, setSelectedProject] = useState<number | null>(null);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  const [isFullscreen, setIsFullscreen] = useState(false);
 
   // Reset image index when opening a new project
   useEffect(() => {
     if (selectedProject !== null) {
       setCurrentImageIndex(0);
+      setIsFullscreen(false);
     }
   }, [selectedProject]);
 
@@ -89,7 +91,11 @@ export function Projects() {
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
-        setSelectedProject(null);
+        if (isFullscreen) {
+          setIsFullscreen(false);
+        } else {
+          setSelectedProject(null);
+        }
       }
     };
     
@@ -104,7 +110,7 @@ export function Projects() {
       window.removeEventListener("keydown", handleKeyDown);
       document.body.style.overflow = "auto";
     };
-  }, [selectedProject]);
+  }, [selectedProject, isFullscreen]);
 
   return (
     <section id="projects" className="py-16 md:py-24 bg-[#f8fafc]/50 relative">
@@ -202,7 +208,7 @@ export function Projects() {
                 <div>
                   <h4 className="text-sm font-bold uppercase tracking-[0.15em] text-slate-900 mb-4">Process Visuals</h4>
                   
-                  <div className="relative rounded-xl overflow-hidden border border-slate-100 shadow-sm bg-slate-50 group">
+                  <div className="relative rounded-xl overflow-hidden border border-slate-100 shadow-sm bg-slate-50 group cursor-zoom-in" onClick={() => setIsFullscreen(true)}>
                     <div className="relative aspect-video w-full flex items-center justify-center">
                       <img 
                         src={projectsData[selectedProject].images[currentImageIndex]} 
@@ -214,14 +220,14 @@ export function Projects() {
                     {projectsData[selectedProject].images.length > 1 && (
                       <>
                         <button 
-                          onClick={() => prevImage(projectsData[selectedProject].images!.length)}
+                          onClick={(e) => { e.stopPropagation(); prevImage(projectsData[selectedProject].images!.length); }}
                           className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/80 hover:bg-white text-slate-700 shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
                           aria-label="Previous image"
                         >
                           <ChevronLeft className="w-5 h-5" />
                         </button>
                         <button 
-                          onClick={() => nextImage(projectsData[selectedProject].images!.length)}
+                          onClick={(e) => { e.stopPropagation(); nextImage(projectsData[selectedProject].images!.length); }}
                           className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/80 hover:bg-white text-slate-700 shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
                           aria-label="Next image"
                         >
@@ -254,11 +260,56 @@ export function Projects() {
                 </div>
               )}
               
-              <div className="bg-[#f0fdf4]/50 rounded-2xl p-6 border border-[#0d9488]/10">
-                <h4 className="text-sm font-bold uppercase tracking-[0.15em] text-[#0d9488] mb-2">Reflections</h4>
-                <p className="text-slate-600 font-light leading-relaxed italic">"{projectsData[selectedProject].reflections}"</p>
-              </div>
+              {selectedProject !== 2 && (
+                <div className="bg-[#f0fdf4]/50 rounded-2xl p-6 border border-[#0d9488]/10">
+                  <h4 className="text-sm font-bold uppercase tracking-[0.15em] text-[#0d9488] mb-2">Reflections</h4>
+                  <p className="text-slate-600 font-light leading-relaxed italic">"{projectsData[selectedProject].reflections}"</p>
+                </div>
+              )}
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* Fullscreen Image Overlay */}
+      {isFullscreen && selectedProject !== null && projectsData[selectedProject].images && (
+        <div 
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-900/95 backdrop-blur-md animate-in fade-in duration-200"
+          onClick={() => setIsFullscreen(false)}
+        >
+          <button 
+            onClick={(e) => { e.stopPropagation(); setIsFullscreen(false); }}
+            className="absolute top-6 right-6 p-3 bg-white/10 hover:bg-white/20 text-white rounded-full transition-colors z-10 backdrop-blur-sm"
+          >
+            <X className="w-6 h-6" />
+          </button>
+
+          <div className="relative w-full h-full p-4 md:p-12 flex items-center justify-center">
+            <img 
+              src={projectsData[selectedProject].images[currentImageIndex]} 
+              alt={`Fullscreen process step ${currentImageIndex + 1}`} 
+              className="max-w-full max-h-full object-contain cursor-zoom-out" 
+              onClick={(e) => e.stopPropagation()}
+            />
+            
+            {projectsData[selectedProject].images.length > 1 && (
+              <>
+                <button 
+                  onClick={(e) => { e.stopPropagation(); prevImage(projectsData[selectedProject].images!.length); }}
+                  className="absolute left-4 md:left-12 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white backdrop-blur-sm flex items-center justify-center transition-colors"
+                  aria-label="Previous image"
+                >
+                  <ChevronLeft className="w-8 h-8" />
+                </button>
+                <button 
+                  onClick={(e) => { e.stopPropagation(); nextImage(projectsData[selectedProject].images!.length); }}
+                  className="absolute right-4 md:right-12 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white backdrop-blur-sm flex items-center justify-center transition-colors"
+                  aria-label="Next image"
+                >
+                  <ChevronRight className="w-8 h-8" />
+                </button>
+              </>
+            )}
           </div>
         </div>
       )}
