@@ -33,7 +33,7 @@ export function Hero() {
             </div>
 
             <p className="text-sm md:text-md text-slate-500 max-w-[580px] leading-relaxed font-light">
-              People Operations professional with hands-on experience across the full contingent employee lifecycle, HRIS data governance, Employee Relations and multi-region recruitment. Completed an end-to-end HRIS migration and built workflow automations in live environments. Now focused on HRIS Analyst and People Systems Roles where operational rigour meets emerging technology.
+              HR Systems specialist who built and ran the entire people function at a US telehealth company spanning 4+ regions and 7 countries, independently. Delivered a full HRIS migration with 100% data integrity, reduced time-to-hire by 40% through AI-augmented recruitment, and managed a contingent workforce of 30-35 people end-to-end. Now focused on HRIS Analyst and People Systems roles where I can use HR logic to automate and improve processes, increasing work efficiency.
             </p>
             
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 md:gap-6 pt-4">
