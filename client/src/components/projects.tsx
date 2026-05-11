@@ -56,11 +56,12 @@ const projectsData: ProjectData[] = [
     outcome: "End-to-end onboarding workflow built and tested with zero manual intervention after setup. One trigger produces five cross-functional outcomes spanning HR, IT, and the candidate simultaneously. Identified that the core architecture of enterprise HRIS platforms, including conditional routing, document generation, cross-functional notifications, and a centralised record, can be replicated in full using no-code tools.",
     reflections: "",
     images: [
-      "/project3/make-flow.png",
-      "/project3/airtable-new-hires.png",
-      "/project3/airtable-tasks.png",
-      "/project3/email-employee.png",
-      "/project3/email-manager.png"
+      "/project3/make-flow-v2.png",
+      "/project3/airtable-new-hires-v2.png",
+      "/project3/airtable-tasks-v2.png",
+      "/project3/email-offer-v2.png",
+      "/project3/email-manager-v2.png",
+      "/project3/slack-it-v2.png"
     ],
     workdayEquivalent: "The equivalent in Workday would use the Onboarding worklet triggered by a hire event in Core HCM, with Business Process Framework handling conditional routing based on Location organization, auto-assigning task groups to the new hire, line manager, and IT based on job profile and location. The logic is identical to what is built here: a trigger, conditional compliance routing, document generation, task assignment, and multi-stakeholder notifications. The process architecture is the same, just different platforms."
   }
