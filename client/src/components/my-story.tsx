@@ -40,7 +40,7 @@ export function MyStory() {
 
             <div className="flex flex-col sm:flex-row gap-3 pt-2">
               <div className="px-4 py-2 bg-[#f0fdf4] text-[#0d9488] rounded-full text-sm font-semibold w-fit shadow-sm border border-[#0d9488]/10">
-                📚 Learning Italian (very slowly)
+                📚 Learning Spanish (very slowly)
               </div>
               <div className="px-4 py-2 bg-[#f0fdf4] text-[#0d9488] rounded-full text-sm font-semibold w-fit shadow-sm border border-[#0d9488]/10">
                 📚 Loves fixing things
