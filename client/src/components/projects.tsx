@@ -56,7 +56,7 @@ const projectsData: ProjectData[] = [
     outcome: "End-to-end onboarding workflow built and tested with zero manual intervention after setup. One trigger produces five cross-functional outcomes spanning HR, IT, and the candidate simultaneously. Identified that the core architecture of enterprise HRIS platforms, including conditional routing, document generation, cross-functional notifications, and a centralised record, can be replicated in full using no-code tools.",
     reflections: "",
     images: [
-      "/project3/make-flow-v2.png",
+      "/project3/make-flow-v3.png",
       "/project3/airtable-new-hires-v2.png",
       "/project3/airtable-tasks-v2.png",
       "/project3/email-offer-v2.png",
