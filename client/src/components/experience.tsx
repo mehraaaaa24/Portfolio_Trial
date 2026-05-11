@@ -6,11 +6,10 @@ const experiences = [
     location: "Remote, US",
     period: "NOV 2024 – PRESENT",
     description: [
-      "Led end-to-end migration from BambooHR to Zoho People & Recruit; conducting cost-benefit analysis, architecting custom automation modules, and managing legacy data migration, delivering a 30% efficiency gain.",
+      "Led end-to-end HRIS migration from BambooHR to Zoho for 50+ employees, conducting cost-benefit analysis, data schema mapping, field normalisation, data migration, custom module configuration, and post-migration UAT, maintaining 100% data integrity.",
       "Configured custom fields and role-based access controls within Zoho People post-migration to align system architecture with organisational hierarchy.",
-      "Managed full-cycle recruitment across 7+ countries, coordinating screening, background checks, and offer administration, while integrating AI-assisted tools to reduce time-to-hire from 1 month to between 1 to 3 weeks.",
-      "Managed the complete employee lifecycle: onboarding, contracts, disciplinary documentation, conflict resolution, and offboarding, as the sole HR function for a multi-national contingent workforce.",
-      "Maintained 100% data integrity across diverse regional regulatory requirements as the sole system administrator across all HR platforms."
+      "Reduced time-to-hire by 40% across 7+ countries (US, LATAM, Philippines, India, South Africa, Ireland) by introducing Zia AI and LinkedIn Hiring Assistant, while coordinating background checks and offer administration.",
+      "Managed complete employee lifecycle, onboarding, contracts, disciplinary documentation, conflict resolution, and offboarding, for 30-40 contingent workers."
     ]
   },
   {
