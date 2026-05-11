@@ -121,7 +121,10 @@ export function NavBar() {
               {link.name}
             </button>
           ))}
-          <Button className="w-full rounded-full h-14 bg-slate-900 mt-4">
+          <Button 
+            className="w-full rounded-full h-14 bg-slate-900 mt-4"
+            onClick={handleResumeClick}
+          >
             Download Resume
           </Button>
         </div>
