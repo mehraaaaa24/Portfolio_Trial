@@ -50,11 +50,11 @@ const projectsData: ProjectData[] = [
     oneLiner: "Built a trigger-based onboarding automation using Make and Airtable, zero manual steps post-setup.",
     modalTitle: "AI-Assisted Onboarding Workflow, Make + Airtable",
     tag: "Workflow Automation",
-    problem: "Manual onboarding requires HR to repeat the same administrative steps for every new hire; collecting data, creating records, sending welcome communications, generating checklists. In scaling teams without a dedicated HRIS admin, this becomes a consistent source of delay and error.",
-    approach: "Mapped the full onboarding sequence from offer acceptance to day-one readiness. Built the workflow in Make (formerly Integromat) with Airtable as the employee record base. Trigger: new row added in Airtable (simulating a new hire record). Workflow: auto-generate a welcome email with role-specific details, create a 30/60/90 day onboarding checklist, and notify the relevant line manager. Documented the Workday-native equivalent implementation alongside the build as a direct comparison.",
-    techStack: ["Make (Integromat)", "Airtable", "Email Automation", "Workflow Mapping", "Workday HCM (conceptual equivalent)"],
-    outcome: "End-to-end onboarding workflow built and tested with zero manual intervention after setup. Identified three process steps commonly done manually in small teams that can be systemised in under two hours using no-code tools.",
-    reflections: "The most useful part was documenting the Workday equivalent alongside the Make version, it made clear that the logic is identical, only the interface differs. Understanding the underlying process is what transfers across platforms, not the tool knowledge itself.",
+    problem: "Manual onboarding requires HR to repeat the same administrative steps for every new hire across every region: collecting data, creating records, generating documents, routing compliance requirements, notifying IT, and sending communications. In scaling teams without a dedicated HRIS admin, this becomes a consistent source of delay, missed steps, and compliance risk, particularly when hiring across multiple geographies with different legal requirements.",
+    approach: "Mapped the full Hire-to-Day 1 sequence from offer acceptance to first-day readiness. Built the workflow in Make (formerly Integromat) with Airtable as the employee record base (acting as the HRIS)\n\nTrigger: new hire record added in Airtable (or HRIS). The workflow then executes five automated outcomes in sequence:\n\n1. A conditional compliance check detects the candidate's region and assigns the correct pre-joining document requirements (India: Form 16, PF, ESIC; US: W-4, I-9, State tax form; UK/EU: Right to Work, NI, GDPR consent) with no manual lookup.\n\n2. A personalised offer letter is auto-generated from a Google Docs template populated with role, start date, and region-specific compliance documents.\n\n3. The IT team receives an instant Slack notification with all hardware setup details.\n\n4. The candidate's Airtable record is updated with the offer letter URL and compliance checklist, feeding directly into the 30/60/90 day onboarding task automation.\n\n5. A personalised welcome email is sent to the hire with their offer letter and pre-joining document list.",
+    techStack: ["Make (Integromat)", "Airtable", "Google Docs", "Slack", "Gmail", "Conditional Workflow", "Logic Workflow Mapping", "Workday HCM (conceptual equivalent)"],
+    outcome: "End-to-end onboarding workflow built and tested with zero manual intervention after setup. One trigger produces five cross-functional outcomes spanning HR, IT, and the candidate simultaneously. Identified that the core architecture of enterprise HRIS platforms, including conditional routing, document generation, cross-functional notifications, and a centralised record, can be replicated in full using no-code tools.",
+    reflections: "",
     images: [
       "/project3/make-flow.png",
       "/project3/airtable-new-hires.png",
@@ -62,7 +62,7 @@ const projectsData: ProjectData[] = [
       "/project3/email-employee.png",
       "/project3/email-manager.png"
     ],
-    workdayEquivalent: "The equivalent in Workday would use the Onboarding worklet triggered by a hire event in Core HCM, automatically assigning task groups to the new hire, manager, and IT based on the job profile. The logic is identical to what I built here: a trigger, conditional routing, task assignment, and notifications. The process architecture is the same, just different platforms."
+    workdayEquivalent: "The equivalent in Workday would use the Onboarding worklet triggered by a hire event in Core HCM, with Business Process Framework handling conditional routing based on Location organization, auto-assigning task groups to the new hire, line manager, and IT based on job profile and location. The logic is identical to what is built here: a trigger, conditional compliance routing, document generation, task assignment, and multi-stakeholder notifications. The process architecture is the same, just different platforms."
   }
 ];
 
@@ -185,7 +185,7 @@ export function Projects() {
               
               <div>
                 <h4 className="text-sm font-bold uppercase tracking-[0.15em] text-slate-900 mb-2">Approach</h4>
-                <p className="text-slate-600 font-light leading-relaxed">{projectsData[selectedProject].approach}</p>
+                <div className="text-slate-600 font-light leading-relaxed whitespace-pre-wrap">{projectsData[selectedProject].approach}</div>
               </div>
               
               <div>
